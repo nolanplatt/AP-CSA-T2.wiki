@@ -1,4 +1,4 @@
-# Weenies Deployment Guide
+# Template Deployment Guide
 
 ## Initial Setup
 
