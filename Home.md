@@ -4,7 +4,7 @@
 | Name      | Role               | Backup Role         |
 |:---------:|--------------------|---------------------|
 | Akshay    | Design Manager     |                     |
-| Arch      | Scrum Master       | Deployment Manager  |
+| Arch      | Scrum Master       | GitHub Admin        |
 | Dane      | Technical Officer  |                     |
 | Nolan     | Deployment Manager | Scrum Master        |
 | Chris     | GitHub Admin       |                     |
