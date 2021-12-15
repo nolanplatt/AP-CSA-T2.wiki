@@ -2,7 +2,7 @@
 
 ## Roles and Backup Roles
 | Name      | Role               | Backup Role         |
-|:------------------:|-------------------|-------------------|
+|:---------:|--------------------|---------------------|
 | Akshay    | Design Manager     |                     |
 | Arch      | Scrum Master       | Deployment Manager  |
 | Dane      | Technical Officer  |                     |
