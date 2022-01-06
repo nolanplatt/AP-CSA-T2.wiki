@@ -2,7 +2,7 @@
 
 ## Creating a new branch:
 1. IntelliJ bottom right corner
-1. + New Branch
+1. Click "+ New Branch"
 1. Right click the new branch and push to GitHub
 1. In the future, push all commits to this branch. The GitHub admin will merge it with the main branch.
 
