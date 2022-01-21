@@ -72,16 +72,27 @@ Class inheritance is used when desiring to use code from a different class.
 This keyword is often used to... not be confused by methods of the same name. Let's suppose you've got a Class called uh... cat. And it inherits things from a parent class called Animal. If they both have a method with the name of makeNoise(), and for some reason you wanted to use the Animal class' makeNoise() function, you'd use the super keyword.
 
 ### Overloading a method, same name different parameters
-[ Incomplete ]
+Two methods with the same name but different parameters. You'll call whichever method matches the arguments you've provided. Example:
+```
+public void overMethod(a, b) {
+    c = a + b
+    System.out.println(c)
+}
+public void overMethod(a) {
+    c = a
+    System.out.println(c)
+}
+```
+Providing two parameters will call the first function while only providing one parameter will call the second function.
 
 ### Overriding a method, same signature of a method
-[ Incomplete ]
+Going back to the Cat/Animal class methods, if Animal has a method called makeNoise() and we don't want to use that function, we can create our own makeNoise() method in the Cat class in order to use that one instead.
 
 ### Abstract Class, Abstract Method
 Abstract Class, a class that can't be called to run on its own. It is instead used as kind of a blueprint for other classes, with classes inheriting from it if they wish to use it as a template.
 
 ### Object superclass methods: toString(), compare(), clone()
-[ Incomplete ]
+These are methods that exist in the default Java Library that can be used to modify reference types instead of the default ==, =, +=, <= signs that are used to modify primitive types.
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 [ Incomplete ]
