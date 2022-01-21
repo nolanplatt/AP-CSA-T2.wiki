@@ -82,7 +82,7 @@ A while loop runs something as long as its condition is true, and doesn't run on
         }
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
-* 1 is extremely good. No matter how much data there is, the runtime never increases.
+* 1 is extremely good. No matter how much data there is, the runtime never increases. A HashMap has efficiency O(1) upon a successful run.
 * sqrt(n) is very good. Runtime increases at the start, but more data doesn't affect the runtime that much (only increases a little). A Binary Search has efficiency sqrt(n).
 * n is linear. The amount of data processed corresponds to runtime. It's like a single loop.
 * n^2 is exponential. The amount of data causes the runtime to increase exponentially. It's like a nested loop.
