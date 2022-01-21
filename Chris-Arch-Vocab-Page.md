@@ -28,10 +28,11 @@ If an integer is divided and the end result is a float or double, the decimal va
 [ Code ]
 
 ### Comparing Strings
-.toString()
+.toString() or .compare()
 
 ### Comparing Objects
-[ Code ]
+.equals()
+It also applies to other reference types like String.
 
 ### for loop, enhanced for loop
 [ Example ]
