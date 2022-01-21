@@ -1,22 +1,71 @@
 # Chris Arch Vocab Page
 ## Chris
 ### Casting, specifically for Division
+If an integer is divided and the end result is a float or double, the decimal value will be truncated (rounded down, but not technically).
+
 ### Casting, specifically for Truncating or Rounding
+[ Code ]
+
 ### Wrapper Classes, why wrap int, double
+[ Code ]
+
 ### Concatenation, rules on mixed type Concatenation
+[ Code ]
+
 ### Math class, specifically Random usage
+[ Code ]
+
 ### Compound Boolean Expression
+[ Code ]
+
 ### Truth Tables
+[ Code ]
+
 ### De Morgan's Law
+[ Code ]
+
 ### Comparing Numbers
+[ Code ]
+
 ### Comparing Strings
+.toString()
+
 ### Comparing Objects
+[ Code ]
+
 ### for loop, enhanced for loop
+[ Example ]
+
 ### while loop versus do while loop
+A while loop runs something as long as its condition is true, and doesn't run once the condition becomes false. A do while loop runs its code first, then checks the condition to see if it should run again. Basically, while loop runs if condition is true - do while loop runs once first, then keeps running if condition is true.
+[ Example ]
+
 ### nested loops
+A for loop inside a for loop.
+[ Example ]
+
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+1 is extremely good. No matter how much data there is, the runtime never increases.
+sqrt(n) is very good. Runtime increases at the start, but more data doesn't affect the runtime that much (only increases a little).
+n is linear. The amount of data processed corresponds to runtime.
+n^2 is exponential. The amount of data causes the runtime to increase exponentially.
+2n^2 is complete garbage.
+
 ### Creating a Class, describe Naming Conventions
+```
+public class NameOfClass {
+    // variables and functions go here.
+}
+```
+
 ### Constructor, describe why there is no return
+```
+public void NameOfClass(a, b) {
+    this.a = a
+    this.b = b
+}
+```
+There is no return because the constructor is used to initialize the class, providing the necessary variable values from outside the class.
 
 ## Arch
 
@@ -95,10 +144,14 @@ Abstract Class, a class that can't be called to run on its own. It is instead us
 These are methods that exist in the default Java Library that can be used to modify reference types instead of the default ==, =, +=, <= signs that are used to modify primitive types.
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
-[ Incomplete ]
+Late binding can be used to create an object that...
+```
+Animal a = new Chicken();
+Animal b = new Goat();
+```
 
 ### Polymorphism: any of overloading, overriding, late binding
-[ Incomplete ]
+Polymorphism - Using overloading and overriding through the inheritance of classes.
 
 ### Web API, REST, FETCH, Async, Request, Response
 * Web API - Application Programming Interface, a framework or concept that provides REST functionalities across the web, supported by many programming languages.
