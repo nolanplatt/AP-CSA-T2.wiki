@@ -22,7 +22,16 @@ Wrapper Classes is the reference type version of the primitive type. So int's wr
 [ Code ]
 
 ### De Morgan's Law
-[ Code ]
+
+        if (oversixfoot && looksfit){
+            System.out.println("You are like Allen (100% chance)");
+        }
+        else if (!(oversixfoot || !looksfit)){
+            System.out.println("You are Charlie (0% chance)");
+        }
+        else if (oversixfoot || looksfit){
+            System.out.println("You have a 50% chance");
+        }
 
 ### Comparing Numbers
 ==
@@ -37,13 +46,33 @@ It also applies to other reference types like String.
 ### for loop, enhanced for loop
 [ Example ]
 
+### for loop, enhanced for loop
+
+    int index=0;
+    for (String word : words) {
+
+      // checks to see if suffix of word contains "ing"
+        if (word.endsWith("ing")){
+          // if word contains "ing" then prints that word
+          System.out.println(String.valueOf(index++)+": "+word);
+        }
+    }
+
 ### while loop versus do while loop
 A while loop runs something as long as its condition is true, and doesn't run once the condition becomes false. A do while loop runs its code first, then checks the condition to see if it should run again. Basically, while loop runs if condition is true - do while loop runs once first, then keeps running if condition is true.
-[ Example ]
 
-### nested loops
-A for loop inside a for loop.
-[ Example ]
+        while (i < j) {
+
+            // If there is a mismatch
+            if (word.charAt(i) != word.charAt(j))
+                super.setData("False");
+            else super.setData("True");
+
+            // Increment first pointer and
+            // decrement the other
+            i++;
+            j--;
+        }
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * 1 is extremely good. No matter how much data there is, the runtime never increases.
