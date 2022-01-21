@@ -7,7 +7,7 @@ If an integer is divided and the end result is a float or double, the decimal va
 [ Code ]
 
 ### Wrapper Classes, why wrap int, double
-[ Code ]
+Wrapper Classes is the reference type version of the primitive type. So int's wrapper class is Integer, and double's wrapper class is Double.
 
 ### Concatenation, rules on mixed type Concatenation
 [ Code ]
@@ -25,7 +25,7 @@ If an integer is divided and the end result is a float or double, the decimal va
 [ Code ]
 
 ### Comparing Numbers
-[ Code ]
+==
 
 ### Comparing Strings
 .toString() or .compare()
@@ -46,11 +46,11 @@ A for loop inside a for loop.
 [ Example ]
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
-1 is extremely good. No matter how much data there is, the runtime never increases.
-sqrt(n) is very good. Runtime increases at the start, but more data doesn't affect the runtime that much (only increases a little).
-n is linear. The amount of data processed corresponds to runtime.
-n^2 is exponential. The amount of data causes the runtime to increase exponentially.
-2n^2 is complete garbage.
+* 1 is extremely good. No matter how much data there is, the runtime never increases.
+* sqrt(n) is very good. Runtime increases at the start, but more data doesn't affect the runtime that much (only increases a little).
+* n is linear. The amount of data processed corresponds to runtime.
+* n^2 is exponential. The amount of data causes the runtime to increase exponentially.
+* 2n^2 is complete garbage.
 
 ### Creating a Class, describe Naming Conventions
 ```
