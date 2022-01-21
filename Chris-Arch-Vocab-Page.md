@@ -1,5 +1,5 @@
 # Chris Arch Vocab Page
-## Chris
+
 ### Casting, specifically for Division
 If an integer is divided and the end result is a float or double, the decimal value will be truncated (rounded down, but not technically).
 
@@ -103,8 +103,6 @@ public void NameOfClass(a, b) {
 }
 ```
 There is no return because the constructor is used to initialize the objects, providing the necessary variable values from outside the class.
-
-## Arch
 
 ### Accessor methods, relationship to getter
 Accessor methods are getters, allowing an outside class to receive/read the value of a variable within the class. Since we intend to send data to a different class, the accessor method should have a return type of whatever data type we are returning, for example String, int, boolean, etc.
