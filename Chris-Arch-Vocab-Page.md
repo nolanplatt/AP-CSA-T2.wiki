@@ -4,22 +4,32 @@
 If an integer is divided and the end result is a float or double, the decimal value will be truncated (rounded down, but not technically).
 
 ### Casting, specifically for Truncating or Rounding
-[ Code ]
+By default without casting, the value is truncated. You'll need to use the Math.round() function in order to round an integer value.
 
 ### Wrapper Classes, why wrap int, double
 Wrapper Classes is the reference type version of the primitive type. So int's wrapper class is Integer, and double's wrapper class is Double.
 
 ### Concatenation, rules on mixed type Concatenation
-[ Code ]
+```
+String a = "con";
+c = a.concat("cat");
+System.out.println(c);
+```
+This code will print out "concat" because "con" and "cat" were concatenated together.
 
 ### Math class, specifically Random usage
-[ Code ]
+Math.random() chooses a random value between 0 and 1 (including decimals!). So, truncating it by casting it to an int will always give the value 0. If we multiply the truncated statement, it'll give us a random value between 0 and whatever value we multiplied it by. So in the end, (int)Math.random() * 8 will choose a random value between 0 and 8.
 
 ### Compound Boolean Expression
-[ Code ]
+```
+if ((myFaceLooksGood == true) && (myIQ >= 100)) {
+    System.out.println("Bill Gates");
+}
+```
+The && is an AND operator, and the if statement will only execute if both conditions are true. There is also an || OR operator.
 
 ### Truth Tables
-[ Code ]
+![](https://www.researchgate.net/profile/Sarah-N-Chowdhury/publication/299612565/figure/tbl1/AS:668948068593682@1536501056879/Basic-Quaternary-Multi-Input-Operators-Truth-Table.png)
 
 ### De Morgan's Law
 
@@ -42,9 +52,6 @@ Wrapper Classes is the reference type version of the primitive type. So int's wr
 ### Comparing Objects
 .equals()
 It also applies to other reference types like String.
-
-### for loop, enhanced for loop
-[ Example ]
 
 ### for loop, enhanced for loop
 
