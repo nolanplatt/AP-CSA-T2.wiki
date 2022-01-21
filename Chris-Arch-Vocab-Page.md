@@ -66,12 +66,36 @@ public static void main(String[] args) {
 The tester method is used to test the class individually, purpose being to test the individual classes for functionality or errors. It normally works by creating an object and then using the object to call the methods inside of the Class. I believe it also uses the syntax of a normal main class?
 
 ### Inheritance, extends
+Class inheritance is used when desiring to use code from a different class.
+
 ### Subclass constructor, super Keyword
+This keyword is often used to... not be confused by methods of the same name. Let's suppose you've got a Class called uh... cat. And it inherits things from a parent class called Animal. If they both have a method with the name of makeNoise(), and for some reason you wanted to use the Animal class' makeNoise() function, you'd use the super keyword.
+
 ### Overloading a method, same name different parameters
+[ Incomplete ]
+
 ### Overriding a method, same signature of a method
+[ Incomplete ]
+
 ### Abstract Class, Abstract Method
+Abstract Class, a class that can't be called to run on its own. It is instead used as kind of a blueprint for other classes, with classes inheriting from it if they wish to use it as a template.
+
 ### Object superclass methods: toString(), compare(), clone()
+[ Incomplete ]
+
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+[ Incomplete ]
+
 ### Polymorphism: any of overloading, overriding, late binding
+[ Incomplete ]
+
 ### Web API, REST, FETCH, Async, Request, Response
+* Web API - Application Programming Interface, a framework or concept that provides REST functionalities across the web, supported by many programming languages.
+* REST - Representational state transfer, the transferal of data across HTTP using a client/server model.
+* FETCH - Getting data from somewhere.
+* Async - Retrieving data without requiring a website refresh or reload.
+* Request - Asking for data.
+* Response - The data received after a request.
+
 ### CRUD
+Create, Read, Update, and Delete. A database should use all of these to be considered... well, a database.
