@@ -102,7 +102,7 @@ public void NameOfClass(a, b) {
     this.b = b
 }
 ```
-There is no return because the constructor is used to initialize the class, providing the necessary variable values from outside the class.
+There is no return because the constructor is used to initialize the objects, providing the necessary variable values from outside the class.
 
 ## Arch
 
