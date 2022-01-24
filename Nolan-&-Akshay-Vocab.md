@@ -237,13 +237,107 @@ An object does not need to be created in order to call the static methods
 
 22. this Keyword
 
+```java
+public Class Main {
+	private int num;	
+
+	public Main(int num) {
+		this.num = num;
+	}
+
+	public int getNum() {
+		return num;
+	}
+
+	public int setNum(newNumber) {
+		num = newNumber
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main();
+	}
+}
+```
+Refers to the variable in the class, so that you are not setting the input variable to itself. 
 
 
 23. main method, tester methods
+
+```java
+public Class Main {
+	private int num;	
+
+	public Main(int num) {
+		this.num = num;
+	}
+
+	public int getNum() {
+		return num;
+	}
+
+	public int setNum(newNumber) {
+		num = newNumber
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main();
+	}
+}
+```
+The main method is where a program always starts.
+
 24. Inheritance, extends
+```java
+class Carti extends Artist {
+```
+Allows you to inherit methods and attributes from other classes using the `extend` keyword. 
+
 25. Subclass constructor, super Keyword
+
+```java
+super.getNum();
+```
+Super is used to refer to methods and attributes in a parent class.
+
 26. Overloading a method, same name different parameters
+
+```java
+public class Area {
+    public double area(double s) {
+        double area = s * s;
+        return area;
+    }
+
+    public double area(double l, double b) {
+        double area = l * b;
+        return area;
+    }
+}
+```
+
+Methods with different parameters, but same method names.
+
 27. Overriding a method, same signature of a method
+
+```
+// Base Class
+class Human {
+    public void a() {
+        System.out.println("Human's a()");
+    }
+}
+  
+// Inherited class
+class John extends Parent {
+    @Override
+    public void a() {
+        System.out.println("John's a()");
+    }
+}
+```
+Methods that do different things, but must have the same return type and parameters. 
+
+
 28. Abstract Class, Abstract Method
 29. Object superclass methods: toString(), compare(), clone()
 30. Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
