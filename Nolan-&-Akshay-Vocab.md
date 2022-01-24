@@ -119,8 +119,8 @@ public Class Main {
 public Class Main {
 	int num;	
 
-	public Main(int newNumber) {
-		num = newNumber;
+	public Main(int startNumber) {
+		num = startNumber;
 	}
 
 	public static void main(String[] args) {
@@ -129,19 +129,19 @@ public Class Main {
 }
 ```
 - Helps "construct" the class, grabs the arguments passed and does whatever you specify with it. 
-- Here we pass the parameter `newNumber` from our instantiation to `num` 
+- Here we pass the parameter `startNumber` from our instantiation to `num` 
 - Now our `mainObject` has a `num` value to use whenever
 - There is no return needed for the constructor, it isn't a method, just used to instantiate and setup a class. 
 
 18. Accessor methods, relationship to getter
 
-```
+```java
 public Class Main {
 	private int num;	
 
 	// constructor
-	public Main(int newNumber) {
-		num = newNumber;
+	public Main(int startNumber) {
+		num = startNumber;
 	}
 
 	public int getNum() {
@@ -157,9 +157,88 @@ public Class Main {
 Accessor methods (also referred to as getter methods) like `getNum()` are used to access (or get) variables from other places in the codebase. Usually a good practice to keep your variables `private` and use Accessor methods to access them whenever you need to. 
 
 19. Mutator methods, relationship to the setter, describe void return type
+```java
+public Class Main {
+	private int num;	
+
+	// constructor
+	public Main(int startNumber) {
+		num = startNumber;
+	}
+
+	public int getNum() {
+		return num;
+	}
+
+	public int setNum(newNumber) {
+		num = newNumber
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main();
+	}
+}
+```
+Mutator methods (also referred to as setter methods) like `setNum()` are used to access (or set) variables from other places in the codebase. Usually a good practice to keep your variables `private` and use Mutator methods to access them whenever you need to. 
+
 20. Static variables, Class variables
+
+```java
+public Class Main {
+	private static int num;	
+
+	// constructor
+	public Main(int startNumber) {
+		num = startNumber;
+	}
+
+	public int getNum() {
+		return num;
+	}
+
+	public int setNum(newNumber) {
+		num = newNumber
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main();
+	}
+}
+```
+- static variables (also referred to as class variables) are shared by all objects of that class, so if I create two objects and change `num` in the second object, that `num` value will change across all objects 
+
+
 21. Static methods, Class methods
+
+```java
+public Class Main {
+	private int num;	
+
+	// constructor
+	public Main(int startNumber) {
+		num = startNumber;
+	}
+
+	public static int getNum() {
+		return num;
+	}
+
+	public int setNum(newNumber) {
+		num = newNumber
+	}
+
+	public static void main(String[] args) {
+		Main.getNum();
+	}
+}
+```
+
+An object does not need to be created in order to call the static methods
+
 22. this Keyword
+
+
+
 23. main method, tester methods
 24. Inheritance, extends
 25. Subclass constructor, super Keyword
