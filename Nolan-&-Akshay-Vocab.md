@@ -94,9 +94,69 @@ Big O notation alludes to how computer scientists classify different algorithms 
 ![](https://www.freecodecamp.org/news/content/images/2020/03/31781165-723a053c-b500-11e7-937c-7b33db281efe.png)
 
 16. Creating a Class, describe Naming Conventions
+
+Let's go step through step with creating a class:
+
+We start with 
+```java
+public Class Main {
+    int num;	
+
+    public static void main(String[] args) {
+    	Main mainObject = new Main();
+    }
+
+}
+```
+
+`public` signifies that the items in this class are accessible from other classes
+`Main` is the name given to the class. The file name must be named the same as the class (Main.java)
+`main` is the method executed by default
+
 17. Constructor, describe why there is no return
+
+```java
+public Class Main {
+	int num;	
+
+	public Main(int newNumber) {
+		num = newNumber;
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main(10);
+	}
+}
+```
+- Helps "construct" the class, grabs the arguments passed and does whatever you specify with it. 
+- Here we pass the parameter `newNumber` from our instantiation to `num` 
+- Now our `mainObject` has a `num` value to use whenever
+- There is no return needed for the constructor, it isn't a method, just used to instantiate and setup a class. 
+
 18. Accessor methods, relationship to getter
-19. Mutator methods, relationship to setter, describe void return type
+
+```
+public Class Main {
+	private int num;	
+
+	// constructor
+	public Main(int newNumber) {
+		num = newNumber;
+	}
+
+	public int getNum() {
+		return num;
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main();
+	}
+}
+```
+
+Accessor methods (also referred to as getter methods) like `getNum()` are used to access (or get) variables from other places in the codebase. Usually a good practice to keep your variables `private` and use Accessor methods to access them whenever you need to. 
+
+19. Mutator methods, relationship to the setter, describe void return type
 20. Static variables, Class variables
 21. Static methods, Class methods
 22. this Keyword
