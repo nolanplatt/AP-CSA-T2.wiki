@@ -33,7 +33,7 @@ The inbuilt Java math class is one of the most widely used classes in the Java, 
 
 Another very widely used Java feature is compound boolean expressions, which are mainly used in deciding statements such as if statements, while/do-while, etc. See below for sample
 
-![](https://cdn.discordapp.com/attachments/692775247749054605/935001289543266384/Screen_Shot_2022-01-23_at_6.40.45_PM.png)
+![](https://cdn.discordapp.com/attachments/692775247749054605/935001790812938360/Screen_Shot_2022-01-23_at_6.43.08_PM.png)
 
 7. Truth Tables
 8. De Morgan's Law
