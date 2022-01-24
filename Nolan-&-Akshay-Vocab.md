@@ -5,7 +5,18 @@ When looking at division in Java, the difference when casting and not using cast
 ![](https://media.discordapp.net/attachments/692775247749054605/934994831862820954/Screen_Shot_2022-01-23_at_6.15.15_PM.png?width=316&height=115)
 
 2. Casting, specifically for Truncating or Rounding
+
+To round any numerical value we can use either Truncate or Round, which are both built in Java methods found in the Math class. 
+Rounding is used to round a decimal value to either the next highest whole number or the next smallest whole number. A decimal > than .5 gets rounded up, anything less is rounded down. Furthermore, the Truncate method simply removes the next decimal value. See screenshot below for example.
+
+![](https://media.discordapp.net/attachments/692775247749054605/934996134957555772/Screen_Shot_2022-01-23_at_6.20.05_PM.png?width=315&height=99)
+
 3. Wrapper Classes, why wrap int, double
+
+Without wrapper classes, Java would not work properly. In simple terms, the most widely used primitive objects (e.g. byte, boolean, etc) can only work properly if we use wrapper classes, which not only contain more methods (like toString, which we have used), but are able to be used in specific items that do not allow primitive objects and require objects (like an ArrayList)
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/934997503345049631/Screen_Shot_2022-01-23_at_6.25.59_PM.png)
+
 4. Concatenation, rules on mixed type Concatenation
 5. Math class, specifically Random usage
 6. Compound Boolean Expression
