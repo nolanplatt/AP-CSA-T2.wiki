@@ -70,6 +70,11 @@ Comparing objects in Java is objectively similar to comparing Strings in the fac
 ![](https://cdn.discordapp.com/attachments/692775247749054605/935009457644134500/Screen_Shot_2022-01-23_at_7.13.23_PM.png)
 
 12. for loop, enhanced for loop
+
+A traditional for loop, or just a for loop, is utilized to iterate through an array, arraylist, or even just repeat a set of code a certain amount of times (e.g. counting to 10 or counting down for 10->0). An enhanced for loop is utilized to provide a concise iteration through an array. See below. 
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/935010727377403934/Screen_Shot_2022-01-23_at_7.18.35_PM.png)
+
 13. while loop versus do while loop
 14. nested loops
 15. Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
