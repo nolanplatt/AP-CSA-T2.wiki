@@ -36,6 +36,11 @@ Another very widely used Java feature is compound boolean expressions, which are
 ![](https://cdn.discordapp.com/attachments/692775247749054605/935001790812938360/Screen_Shot_2022-01-23_at_6.43.08_PM.png)
 
 7. Truth Tables
+
+Truth Tables are visually and programmatically similar to compound boolean expressions in the aspect that they use multi-conditional logic such as AND (&&) or OR (||) in deciding statements. See the below truth table for sample, in which each conditional option is shown through each row/column.
+
+![](https://i.pinimg.com/originals/ce/43/b7/ce43b76b06f2e3e515d779950dc3c2a2.gif)
+
 8. De Morgan's Law
 9. Comparing Numbers
 10. Comparing Strings
