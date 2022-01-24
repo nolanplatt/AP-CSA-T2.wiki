@@ -430,4 +430,17 @@ class Soham extends Human {
 ```
 
 32. Web API, REST, FETCH, Async, Request, Response
+
+Web APIs are Application Programming Interfaces available on the internet, usually, applications will query these APIs asking for specific information. For example, a COVID-19 tracker may utilize Web APIs built by departments of health of various countries. 
+
+REST is an online open web standard that programs that communicate on the web must use. This mainly deals with the HTTP protocol. GET and POST are the two most popular request types in HTTP.
+
+```
+GET https://us.covid-response.gov/web/api/cases?state=california?date=01242022
+```
+
 33. CRUD
+
+Create, read, update, delete. 
+
+These are the four main operations used in "persistent storage". Examples of persistent storage applications are software such as MongoDB, MySQL, and Redis.  
