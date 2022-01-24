@@ -52,6 +52,11 @@ DeMorgan's Law is one of the few yet crucial laws one must know for the APCSA ex
 * "!=" becomes "=="
 
 9. Comparing Numbers
+
+Comparing numbers are very simple yet fundamental to the Java language. When comparing, Java either returns 1 or 0 (true or false). Not just limited to single object, we can compare ints & doubles along with int/int and double/double. See below for sample.
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/935001790812938360/Screen_Shot_2022-01-23_at_6.43.08_PM.png)
+
 10. Comparing Strings
 11. Comparing Objects
 12. for loop, enhanced for loop
