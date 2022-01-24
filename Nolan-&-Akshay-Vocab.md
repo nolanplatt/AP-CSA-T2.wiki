@@ -42,6 +42,15 @@ Truth Tables are visually and programmatically similar to compound boolean expre
 ![](https://i.pinimg.com/originals/ce/43/b7/ce43b76b06f2e3e515d779950dc3c2a2.gif)
 
 8. De Morgan's Law
+
+DeMorgan's Law is one of the few yet crucial laws one must know for the APCSA exam as it is tested every single year both in MC and FRQ. The law describes how Java and programmers should deal with complex compound boolean expressions. Essentially, De Morgan designed the following conditions that MUST be met when we have something that has both AND (&&) as well as OR (&&), OR both of the same condition which makes it complex:
+> goes to <=
+< goes to >=
+<= goes to >
+>= goes to <
+== goes to !=
+!= becomes ==
+
 9. Comparing Numbers
 10. Comparing Strings
 11. Comparing Objects
