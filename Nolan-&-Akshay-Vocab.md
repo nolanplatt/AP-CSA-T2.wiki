@@ -319,7 +319,7 @@ Methods with different parameters, but same method names.
 
 27. Overriding a method, same signature of a method
 
-```
+```java
 // Base Class
 class Human {
     public void a() {
@@ -337,10 +337,97 @@ class John extends Parent {
 ```
 Methods that do different things, but must have the same return type and parameters. 
 
-
 28. Abstract Class, Abstract Method
+
+```java
+abstract class Human {
+  public abstract void humanYell();
+}
+
+class Soham extends Human {
+  public void humanYell() {
+    System.out.println("AAUAHHHHH");
+  }
+}
+```
+Can create a skeleton of a class without any content, make subclasses to add content to a pre-existing skeleton. 
+
 29. Object superclass methods: toString(), compare(), clone()
+
+```java
+public Class Main {
+	private int num;	
+
+	public Main(int num) {
+		this.num = num;
+	}
+
+	public int getNum() {
+		return num;
+	}
+
+	public int setNum(newNumber) {
+		num = newNumber
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main();
+		mainObject.toString();
+	}
+}
+```
+Object superclass methods are all inherited from the main Java Object class, however, these can be overridden and changed to fit our own uses.
+
+```java
+public Class Main {
+	private int num;	
+
+	public Main(int num) {
+		this.num = num;
+	}
+
+	public int getNum() {
+		return num;
+	}
+
+	public int setNum(newNumber) {
+		num = newNumber
+	}
+
+	public String toString() {
+		System.out.println(num + "hello ");
+	}
+
+	public static void main(String[] args) {
+		Main mainObject = new Main();
+		mainObject.toString();
+	}
+}
+```
+
 30. Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
+
+Types become determined during the runtime of the program. Kind of like dynamic typing in Python or Javascript.
+
+```java
+Color blue = new Tiger();
+```
+
 31. Polymorphism: any of overloading, overriding, late binding
+
+Different forms or versions of original/parent classes. An example is inheriting some things from our abstracted class and then changing it. 
+
+```java
+abstract class Human {
+  public abstract void humanYell();
+}
+
+class Soham extends Human {
+  public void humanYell() {
+    System.out.println("AAUAHHHHH");
+  }
+}
+```
+
 32. Web API, REST, FETCH, Async, Request, Response
 33. CRUD
