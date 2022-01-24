@@ -18,6 +18,11 @@ Without wrapper classes, Java would not work properly. In simple terms, the most
 ![](https://cdn.discordapp.com/attachments/692775247749054605/934997503345049631/Screen_Shot_2022-01-23_at_6.25.59_PM.png)
 
 4. Concatenation, rules on mixed type Concatenation
+
+When combining Strings in Java, one must understand concatenation, which in layman's terms is the rules on combining Strings, or in some cases the joining of integers or other objects in a String. We must understand that when forming a String, if we are combining two ints to form a String, they are **not** just added together - instead, they are combined, or "put together" See below for example
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/934999047159291944/Screen_Shot_2022-01-23_at_6.32.09_PM.png)
+
 5. Math class, specifically Random usage
 6. Compound Boolean Expression
 7. Truth Tables
