@@ -76,6 +76,11 @@ A traditional for loop, or just a for loop, is utilized to iterate through an ar
 ![](https://cdn.discordapp.com/attachments/692775247749054605/935010727377403934/Screen_Shot_2022-01-23_at_7.18.35_PM.png)
 
 13. while loop versus do while loop
+
+A while loop runs code over and over again whilst that condition still applies. For example, if we're using a while loop while an integer is < 100, that block of code will repeat indefinitely until that same integer is > 100. On the contrary, a do-while loop simply runs the code **before** checking any condition, meaning that even if an integer is > 100, the code will still run.
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/935012007885824010/Screen_Shot_2022-01-23_at_7.23.43_PM.png)
+
 14. nested loops
 15. Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 16. Creating a Class, describe Naming Conventions
