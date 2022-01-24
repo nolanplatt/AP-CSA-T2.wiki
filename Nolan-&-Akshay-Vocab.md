@@ -1,4 +1,6 @@
 1. Casting, specifically for Division
+When looking at division in Java, the difference when casting and not using casting is pretty large. To illustrate, when we do not cast the result of division, we will get a non-exact answer - meaning that Java will simply return the closest integer. This is because in Java, the result of division (/) is always an Integer, and is therefore a whole number. On the contrary, when we cast the result to a Double, Java will return the exact answer. See below for functionality. 
+![](https://media.discordapp.net/attachments/692775247749054605/934994831862820954/Screen_Shot_2022-01-23_at_6.15.15_PM.png?width=316&height=115)
 2. Casting, specifically for Truncating or Rounding
 3. Wrapper Classes, why wrap int, double
 4. Concatenation, rules on mixed type Concatenation
