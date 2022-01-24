@@ -58,6 +58,11 @@ Comparing numbers are very simple yet fundamental to the Java language. When com
 ![](https://cdn.discordapp.com/attachments/692775247749054605/935001790812938360/Screen_Shot_2022-01-23_at_6.43.08_PM.png)
 
 10. Comparing Strings
+
+Contrasted to comparing numbers/objects, comparing strings is very special. This is by far one of the most missed concepts by CS students, specifically those in APCSP/APCSA. To compare strings, we must use string1.equals(string2);, rather than ==. This is because == checks for matching, identical **objects**. For example, obj1==obj1 will return true since they are both the same EXACT object, but ob1!=obj2, since they are different objects even if they have the same value. See below for sample.
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/935008589922328596/Screen_Shot_2022-01-23_at_7.10.09_PM.png)
+
 11. Comparing Objects
 12. for loop, enhanced for loop
 13. while loop versus do while loop
