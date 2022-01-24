@@ -24,7 +24,17 @@ When combining Strings in Java, one must understand concatenation, which in laym
 ![](https://cdn.discordapp.com/attachments/692775247749054605/934999047159291944/Screen_Shot_2022-01-23_at_6.32.09_PM.png)
 
 5. Math class, specifically Random usage
+
+The inbuilt Java math class is one of the most widely used classes in the Java, since it has dozens of uses like random, sqrts, calculating and converting logarithms, etc. See below for a sample on using the Math.random() method.
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/935000413940355132/Screen_Shot_2022-01-23_at_6.37.32_PM.png)
+
 6. Compound Boolean Expression
+
+Another very widely used Java feature is compound boolean expressions, which are mainly used in deciding statements such as if statements, while/do-while, etc. See below for sample
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/935001289543266384/Screen_Shot_2022-01-23_at_6.40.45_PM.png)
+
 7. Truth Tables
 8. De Morgan's Law
 9. Comparing Numbers
