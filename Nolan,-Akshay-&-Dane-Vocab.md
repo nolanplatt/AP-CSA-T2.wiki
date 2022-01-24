@@ -444,3 +444,9 @@ GET https://us.covid-response.gov/web/api/cases?state=california?date=01242022
 Create, read, update, delete. 
 
 These are the four main operations used in "persistent storage". Examples of persistent storage applications are software such as MongoDB, MySQL, and Redis.  
+
+```SQL
+UPDATE Grades
+SET SeedScore = 12/5;
+WHERE Name = 'Akshay';
+```
