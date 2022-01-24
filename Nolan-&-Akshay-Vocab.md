@@ -88,6 +88,11 @@ In Java, nested loops are utilized when we need to loop via a multidimensional a
 ![](https://cdn.discordapp.com/attachments/692775247749054605/935013121960075294/Screen_Shot_2022-01-23_at_7.28.08_PM.png)
 
 15. Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
+
+Big O notation alludes to how computer scientists classify different algorithms and compiling time-speeds like binary search, nested/single loops, etc. It is used to compare how different algorithms perform and how fast they run. Essentially, Big O notation examines the complexity of a Java function and as it approaches a certain value or, in this case, the end of the algorithm. Calculating the O(n), or Big O, requires methods of calculus. The table below gives a good classification of different Big O notations.
+
+![](https://www.freecodecamp.org/news/content/images/2020/03/31781165-723a053c-b500-11e7-937c-7b33db281efe.png)
+
 16. Creating a Class, describe Naming Conventions
 17. Constructor, describe why there is no return
 18. Accessor methods, relationship to getter
