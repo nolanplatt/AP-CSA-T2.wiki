@@ -64,6 +64,11 @@ Contrasted to comparing numbers/objects, comparing strings is very special. This
 ![](https://cdn.discordapp.com/attachments/692775247749054605/935008589922328596/Screen_Shot_2022-01-23_at_7.10.09_PM.png)
 
 11. Comparing Objects
+
+Comparing objects in Java is objectively similar to comparing Strings in the fact that they require the special usage of .equals() whilst checking for an identical value, rather than checking if the two objects are distinctively equal (exact same object, which is highly unlikely and ineffective nevertheless).
+
+![](https://cdn.discordapp.com/attachments/692775247749054605/935009457644134500/Screen_Shot_2022-01-23_at_7.13.23_PM.png)
+
 12. for loop, enhanced for loop
 13. while loop versus do while loop
 14. nested loops
