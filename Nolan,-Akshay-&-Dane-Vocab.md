@@ -333,7 +333,7 @@ class Human {
 }
   
 // Inherited class
-class John extends Parent {
+class John extends Human {
     @Override
     public void a() {
         System.out.println("John's a()");
