@@ -53,6 +53,9 @@ DeMorgan's Law is one of the few yet crucial laws one must know for the APCSA ex
 * "==" goes to "!="
 * "!=" becomes "=="
 
+not (A or B) = (not A) and (not B)
+not (A and B) = (not A) or (not B),
+
 9. Comparing Numbers
 
 Comparing numbers are very simple yet fundamental to the Java language. When comparing, Java either returns 1 or 0 (true or false). Not just limited to single object, we can compare ints & doubles along with int/int and double/double. See below for sample.
