@@ -7,10 +7,10 @@
 
 <h1> FRQ 6 </h1>
 <ul>
-  <p> 6.1 </p>
+  <h2> 6.1 </h2>
   <li> Enhanced For Loop </li>
   <li> loop through array by index </li>
-  <p> 6.2 </p>
+  <h2> 6.2 </h2>
   <li> use class object from constructor to call methods within class </li>
 </ul>
 
