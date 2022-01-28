@@ -18,5 +18,4 @@
 <ul>
   <li> Arraylist </li>
   <li> Sorting an Arraylist </li>
-  <li>  </li>
 </ul>
