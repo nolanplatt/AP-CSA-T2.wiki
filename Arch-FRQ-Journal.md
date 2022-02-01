@@ -4,7 +4,13 @@
 ### Topic: Scanner
 One requirement was to make a single web-page or replit that contained all the FRQs. In order to accomplish this, I tried to move all the code from my individual replits into one replit and access all of them through a single selection menu.
 ### Bug: Scanner Input Type
-A bug I found was that some inputs would randomly be skipped over. I spent a while trying to find what caused it, but I managed to find it in the end. ...
+* A bug I found was that some inputs would randomly be skipped over. I spent a while trying to find what caused it, but I managed to find it in the end. I was using a single Scanner Object and passing it to other the other classes, but I would sometimes switch data types depending on what College Board wanted.
+* Most of the time, they wanted a String, so I mostly used scanObj.nextLine(). However, the issue came when I tried to use other data types like scanObj.nextInt(), scanObj.nextDouble(), or scanObj.nextBool(). The input would be fine, but the moment I switched back to scanObj.nextLine(), the input would be skipped.
+* In order to fix this issue, I needed to find a way to always use scanObj.nextLine(). For integers and doubles, I ended up using the Integer and Double wrapper class in order to parse the result from the String into an int or double.
+```
+Integer.parseInt(scanObj.nextLine());
+Double.parseDouble(scanObj.nextLine());
+```
 
 ## Unit 2
 
