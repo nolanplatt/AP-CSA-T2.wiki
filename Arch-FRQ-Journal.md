@@ -11,6 +11,27 @@ One requirement was to make a single web-page or replit that contained all the F
 Integer.parseInt(scanObj.nextLine());
 Double.parseDouble(scanObj.nextLine());
 ```
+* For a boolean I had to basically make a setter and getter for a local variable, as well as error checking and preventing empty inputs.
+```
+boolean rsvp = false;
+String rsvpString = "";
+    boolean inputEmptyOrWrong = true;
+
+    while (inputEmptyOrWrong == true) {
+      System.out.println("Input rsvp (true or false):");
+      rsvpString = scanObj.nextLine();
+      if (rsvpString.equals("true") || rsvpString.equals("false")) {
+        inputEmptyOrWrong = false;
+      }
+    }
+
+    if (rsvpString.equals("true")) {
+      rsvp = true;
+    }
+    else if (rsvpString.equals("false")) {
+      rsvp = false;
+    }
+```
 
 ## Unit 2
 
