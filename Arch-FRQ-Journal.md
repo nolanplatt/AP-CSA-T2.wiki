@@ -8,7 +8,7 @@
 
 ## Unit 5 Part 1 (named 5a in the replit)
 
-## Unit 5 Part 2 (named 5b)
+## Unit 5 Part 2 (5b)
 
 ## Unit 6 Part 1 (6a)
 
