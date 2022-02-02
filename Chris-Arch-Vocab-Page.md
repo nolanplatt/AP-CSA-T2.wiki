@@ -96,16 +96,32 @@ The && is an AND operator, and the if statement will only execute if both condit
 
 ### Comparing Numbers
 ==
+```
+if (4 == 4) {
+  System.out.println("4 is indeed 4.");
+}
+```
 
 ### Comparing Strings
 .toString() or .compare()
+```
+int a = 4;
+a.toString();
+System.out.println(a + 5);
+// Prints out 45
+```
 
 ### Comparing Objects
 .equals()
 It also applies to other reference types like String.
+```
+if ("4".equals("4")) {
+  System.out.println("'4' is indeed '4'.");
+}
+```
 
 ### for loop, enhanced for loop
-
+```
     int index=0;
     for (String word : words) {
 
@@ -115,10 +131,11 @@ It also applies to other reference types like String.
           System.out.println(String.valueOf(index++)+": "+word);
         }
     }
+```
 
 ### while loop versus do while loop
 A while loop runs something as long as its condition is true, and doesn't run once the condition becomes false. A do while loop runs its code first, then checks the condition to see if it should run again. Basically, while loop runs if condition is true - do while loop runs once first, then keeps running if condition is true.
-
+```
         while (i < j) {
 
             // If there is a mismatch
@@ -131,13 +148,14 @@ A while loop runs something as long as its condition is true, and doesn't run on
             i++;
             j--;
         }
+```
 
 ### Big O notation (Hash map, Binary Search, Single loop, Nested Loop)
 * 1 is extremely good. No matter how much data there is, the runtime never increases. A HashMap has efficiency O(1) upon a successful run.
 * sqrt(n) is very good. Runtime increases at the start, but more data doesn't affect the runtime that much (only increases a little). A Binary Search has efficiency sqrt(n).
 * n is linear. The amount of data processed corresponds to runtime. It's like a single loop.
 * n^2 is exponential. The amount of data causes the runtime to increase exponentially. It's like a nested loop.
-* 2n^2 is complete garbage.
+* 2n^2 is complete garbage. Sometimes it's the only way though...
 
 ### Creating a Class, describe Naming Conventions
 ```
@@ -157,12 +175,38 @@ There is no return because the constructor is used to initialize the objects, pr
 
 ### Accessor methods, relationship to getter
 Accessor methods are getters, allowing an outside class to receive/read the value of a variable within the class. Since we intend to send data to a different class, the accessor method should have a return type of whatever data type we are returning, for example String, int, boolean, etc.
+```
+private String arch = "huang";
+
+public String getArch() {
+  return arch;
+}
+```
 
 ### Mutator methods, relationship to setter, describe void return type
 Mutator methods are setters, receiving an argument from an outside class and sets one of its own variables to the parameter received. Since the outside class isn't intended to receive any data back, the method should be of the void return type.
+```
+private String arch = "huang";
+
+public void setArch(String input) {
+  arch = input;
+}
+```
 
 ### Static variables, Class variables
 Static variables is a synonym with Class variable. They are the same as any other variable, except for the fact that Objects that use the variable don't get their own separate copy. In other words, static variables only have one instance of themselves, changing it using one object and then changing it with another will modify the only existing one. This is best shown in the PasswordGenerator.java FRQ.
+```
+class Arch {
+  private static String arch = "huang";
+
+  public void setArch(String input) {
+    arch = input;
+  }
+}
+
+class Main [UNFINISHED CODE SEGMENT]
+
+```
 
 ### Static methods, Class methods
 Static methods is a synonym with Class methods. They can't be called by Objects, instead requiring the class to call them. An example would be:
