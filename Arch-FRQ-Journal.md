@@ -7,16 +7,16 @@
 
 ### Bug: Calling Other Classes
 * I realized I couldn't call the methods inside the individual FRQ classes using objects, then I realized the methods inside were static. Since static methods don't belong to the object, but to the class, I needed to use the Class itself to call the methods within.
-
-### Topic: Scanner + Passing Objects
 ```
-// Incorrect
+// For a non-static method:
 Unit1 unitOneObj = new Unit1();
 unitOneObj.process();
 
-// Static
+// For a static method:
 Unit1.process();
 ```
+
+### Topic: Scanner + Passing Objects
 * Setting up a scanner:
 ```
 import java.util.Scanner;
