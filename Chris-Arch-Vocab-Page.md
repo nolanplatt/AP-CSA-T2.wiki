@@ -20,21 +20,56 @@ System.out.println(a/c);
 By default without casting, the value is truncated. You'll need to use the Math.round() function in order to round an integer value.
 ```
 double a = 2.7;
+
+System.out.println(a);
+// Prints 2.7
+
+System.out.println( (int)a );
+// Prints 2
+
+System.out.println( Math.round(a) );
+// Prints 3
 ```
 
 ### Wrapper Classes, why wrap int, double
 Wrapper Classes is the reference type version of the primitive type. So int's wrapper class is Integer, and double's wrapper class is Double.
+```
+String one = "1";
+System.out.println(one + 2);
+// Prints 12, this value gets concat'd instead of added.
+
+int one = Integer.parseInt("1");
+System.out.println(one + 2);
+// Prints 3
+```
 
 ### Concatenation, rules on mixed type Concatenation
 ```
 String a = "con";
 c = a.concat("cat");
 System.out.println(c);
+// Prints "concat", uncommonly used.
+
+String a = "con";
+String c = "cat";
+System.out.println(a + c);
+// Prints "concat"
 ```
-This code will print out "concat" because "con" and "cat" were concatenated together.
+Either code segments will print out "concat" because "con" and "cat" were concatenated together.
 
 ### Math class, specifically Random usage
 Math.random() chooses a random value between 0 and 1 (including decimals!). So, truncating it by casting it to an int will always give the value 0. If we multiply the truncated statement, it'll give us a random value between 0 and whatever value we multiplied it by. So in the end, (int)Math.random() * 8 will choose a random value between 0 and 8.
+```
+// If we wish to print out a random value between 8 and 12:
+Math.random()
+// will print out a double between 0 and 0.999999
+(int) Math.random()
+// will print out an int between 0 and 0 (truncated from 1).
+(int) Math.random() * 5
+// will print out an int between 0 and 4 (truncated from 5).
+(int) Math.random() * 5 + 8
+// will print out an int between 8 and 12 (truncated from 13).
+```
 
 ### Compound Boolean Expression
 ```
