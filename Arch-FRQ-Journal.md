@@ -3,9 +3,29 @@
 ## Overall Main Class
 ### Topic: Calling Other Classes (objects vs. static)
 * One requirement was to make a single web-page or replit that contained all the FRQs. In order to accomplish this, I tried to move all the code from my individual replits into one replit and access all of them through a single selection menu.
-* (objects vs. static)...
+### Bug: Calling Other Classes
+* I realized I couldn't call the methods inside the individual FRQ classes using objects, then I realized the methods inside were static. Since static methods don't belong to the object, but to the class, I needed to use the Class itself to call the methods within.
 ### Topic: Scanner + Passing Objects
-* ...
+* Setting up a scanner:
+```
+import java.util.Scanner;
+Scanner scanObj = new Scanner(System.in);
+System.out.println("Input:");
+String input = scanObj.nextLine();
+```
+* Using multiple scanners for each class ran into errors, and they'd each need to have their own separate names. In order to fix this, I could pass the existing scanner Object into each of the classes that need user input, and use scanObj from there.
+```
+Unit2.process(scanObj);
+
+class Unit2 {
+  public static void process(Scanner scanObj) {
+    int a = Integer.parseInt(scanObj.nextLine());
+  }
+}
+```
+```
+
+```
 ### Bug: Scanner Input Type
 * A bug I found was that some inputs would randomly be skipped over. I spent a while trying to find what caused it, but I managed to find it in the end. I was using a single Scanner Object and passing it to other the other classes, but I would sometimes switch data types depending on what College Board wanted.
 * Most of the time, they wanted a String, so I mostly used scanObj.nextLine(). However, the issue came when I tried to use other data types like scanObj.nextInt(), scanObj.nextDouble(), or scanObj.nextBool(). The input would be fine, but the moment I switched back to scanObj.nextLine(), the input would be skipped.
