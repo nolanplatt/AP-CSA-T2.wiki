@@ -117,7 +117,7 @@ else {
 
 ### Topic: Iteration
 * Unit 4 was tricky. It looked simple, with only one part, but the part required you to detect the longest streak of letters in a string, then print out the letter detected and the amount that was consecutively found.
-* In order to solve this, I used a character array and a double pointer algorithm in order to detect the longest streak and keep a memory of the previous longest streak. I'm too lazy to type out the explanation for my thought process again, so I'll just let the code and comments explain it for me.
+* In order to solve this, I used a character array, a nested for loop, and a double pointer algorithm in order to detect the longest streak and keep a memory of the previous longest streak. I'm too lazy to rethink and retype my thought process from the time, so I'll just leave the code and comments here instead.
 ```
 public static void longestStreak(String str) {
   // Initialize Variables
@@ -158,7 +158,7 @@ public static void longestStreak(String str) {
 
   // Print end result.
   System.out.println(longestChar + " " + lengthChar);
-
+  // Arch Unit 4a Complete :D
 }
 ```
 
