@@ -15,16 +15,17 @@ String input = scanObj.nextLine();
 ```
 * Using multiple scanners for each class ran into errors, and they'd each need to have their own separate names. In order to fix this, I could pass the existing scanner Object into each of the classes that need user input, and use scanObj from there.
 ```
-Unit2.process(scanObj);
+class Main {
+  public static void main(String[] args) {
+    Unit2.process(scanObj);
+  }
+}
 
 class Unit2 {
   public static void process(Scanner scanObj) {
-    int a = Integer.parseInt(scanObj.nextLine());
+    int unitTwoInput = scanObj.nextLine();
   }
 }
-```
-```
-
 ```
 ### Bug: Scanner Input Type
 * A bug I found was that some inputs would randomly be skipped over. I spent a while trying to find what caused it, but I managed to find it in the end. I was using a single Scanner Object and passing it to other the other classes, but I would sometimes switch data types depending on what College Board wanted.
