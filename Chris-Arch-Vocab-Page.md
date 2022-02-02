@@ -2,9 +2,25 @@
 
 ### Casting, specifically for Division
 If an integer is divided and the end result is a float or double, the decimal value will be truncated (rounded down, but not technically).
+```
+int a = 5;
+int b = 2;
+System.out.println(a/b);
+// Prints 2
+
+System.out.println( (double)a/b );
+// Prints 2.5
+
+double c = 2.0;
+System.out.println(a/c);
+// Prints 2.5
+```
 
 ### Casting, specifically for Truncating or Rounding
 By default without casting, the value is truncated. You'll need to use the Math.round() function in order to round an integer value.
+```
+double a = 2.7;
+```
 
 ### Wrapper Classes, why wrap int, double
 Wrapper Classes is the reference type version of the primitive type. So int's wrapper class is Integer, and double's wrapper class is Double.
