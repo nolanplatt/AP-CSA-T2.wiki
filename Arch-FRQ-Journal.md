@@ -1,10 +1,13 @@
 # Arch FRQ Journal
 
 ## Overall Main Class
+
 ### Topic: Calling Other Classes (objects vs. static)
 * One requirement was to make a single web-page or replit that contained all the FRQs. In order to accomplish this, I tried to move all the code from my individual replits into one replit and access all of them through a single selection menu.
+
 ### Bug: Calling Other Classes
 * I realized I couldn't call the methods inside the individual FRQ classes using objects, then I realized the methods inside were static. Since static methods don't belong to the object, but to the class, I needed to use the Class itself to call the methods within.
+
 ### Topic: Scanner + Passing Objects
 ```
 // Incorrect
@@ -35,6 +38,7 @@ class Unit1 {
   }
 }
 ```
+
 ### Bug: Scanner Input Type
 * A bug I found was that some inputs would randomly be skipped over. I spent a while trying to find what caused it, but I managed to find it in the end. I was using a single Scanner Object and passing it to other the other classes, but I would sometimes switch data types depending on what College Board wanted.
 * Most of the time, they wanted a String, so I mostly used scanObj.nextLine(). However, the issue came when I tried to use other data types like scanObj.nextInt(), scanObj.nextDouble(), or scanObj.nextBool(). The input would be fine, but the moment I switched back to scanObj.nextLine(), the input would be skipped.
@@ -47,25 +51,45 @@ Double.parseDouble(scanObj.nextLine());
 ```
 boolean rsvp = false;
 String rsvpString = "";
-    boolean inputEmptyOrWrong = true;
+boolean inputEmptyOrWrong = true;
 
-    while (inputEmptyOrWrong == true) {
-      System.out.println("Input rsvp (true or false):");
-      rsvpString = scanObj.nextLine();
-      if (rsvpString.equals("true") || rsvpString.equals("false")) {
-        inputEmptyOrWrong = false;
-      }
-    }
+while (inputEmptyOrWrong == true) {
+  System.out.println("Input rsvp (true or false):");
+  rsvpString = scanObj.nextLine();
+  if (rsvpString.equals("true") || rsvpString.equals("false")) {
+    inputEmptyOrWrong = false;
+  }
+}
 
-    if (rsvpString.equals("true")) {
-      rsvp = true;
-    }
-    else if (rsvpString.equals("false")) {
-      rsvp = false;
-    }
+if (rsvpString.equals("true")) {
+  rsvp = true;
+}
+else if (rsvpString.equals("false")) {
+  rsvp = false;
+}
 ```
 
 ## Unit 2
+
+### Topic: Using Objects
+* Unit 2 was fairly straightforward, using the gradShow Object in order to call the methods contained within LightSequence. Since CollegeBoard omitted the implementation from the LightSequence class, I had to code it myself.
+
+### Topic: String Ops and Math
+* I had to use a few existing Java libraries and operations in order to complete this FRQ.
+* In relation to String Ops, 2d required a custom method that inserted a segment in the middle of a string. In order to solve this, I used the .substring() method in order to split the string in half, then concat the segment in between the string. The .substring() method takes in two parameters, one is the starting index and the other is the ending index. As an example, "ABCDEFG".substring(2, 5); would return "CDE".
+```
+public String insertSegment(String segment, int ind) {
+  String sequenceStart = sequence.substring(0, ind);
+  String sequenceEnd = sequence.substring(ind);
+  String resultSeq = sequenceStart + segment + sequenceEnd;
+  return resultSeq;
+}
+```
+* 2e required the ability to cut out a part from a string. In order to accomplish this, I used the .replaceFirst() method. The .replaceFirst() method takes two parameters, the first one being the segment within the string you wish to replace, the second one being what you want to replace it with. As an example, "TREES".replaceFirst("EE", ""); would return "TRS".
+* 2f required the pythagorean theorem. c = √(a^2 + b^2).
+```
+double c = Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2));
+```
 
 ## Unit 3
 
