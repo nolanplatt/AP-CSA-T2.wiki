@@ -119,65 +119,46 @@ else {
 * Unit 4 was tricky. It looked simple, with only one part, but the part required you to detect the longest streak of letters in a string, then print out the letter detected and the amount that was consecutively found.
 * In order to solve this, I used a character array and a double pointer algorithm in order to detect the longest streak and keep a memory of the previous longest streak. I'm too lazy to type out the explanation for my thought process again, so I'll just let the code and comments explain it for me.
 ```
-import java.util.Scanner;
+public static void longestStreak(String str) {
+  // Initialize Variables
+  char longestChar = '?';
+  int lengthChar = 0;
+  int i = 0;
+  int j = 0;
 
-class Unit4 {
-
-  public static void process(Scanner scanObj) {
-    // Created User Input System
-    // Scanner scanObj = new Scanner(System.in);
-    System.out.println("Input String with consecutive letters:");
-    String input = scanObj.nextLine();
-
-    // Call Unit 4a method using input
-    System.out.println("Longest Streak Letter:");
-    longestStreak(input);
-
-    // Close scanner to prevent resource leak :)
-    // scanObj.close();
-  }
-
-  public static void longestStreak(String str) {
-    // Initialize Variables
-    char longestChar = '?';
-    int lengthChar = 0;
-    int i = 0;
-    int j = 0;
-
-    // Unit 4a
-    char[] charArray = str.toCharArray();
-    while (j < charArray.length) {
-      // Move J forward on start.
-      if (j == 0) {
-        j++;
-      }
-      // If J finds a duplicate, move J forward.
-      else if (charArray[j] == charArray[i]) {
-        j++;
-        // When J reaches the last value of the array, check one last time.
-        if (j == charArray.length) {
-          if (j - i > lengthChar) {
-          longestChar = charArray[i];
-          lengthChar = j - i;
-          }
-        }
-      }
-      // If J reaches a new letter, check if the letter and amount is greater than the previously recorded value. If so, overwrite the value.
-      else if (charArray[j] != charArray[i]) {
+  // Unit 4a
+  char[] charArray = str.toCharArray();
+  while (j < charArray.length) {
+    // Move J forward on start.
+    if (j == 0) {
+      j++;
+    }
+    // If J finds a duplicate, move J forward.
+    else if (charArray[j] == charArray[i]) {
+      j++;
+      // When J reaches the last value of the array, check one last time.
+      if (j == charArray.length) {
         if (j - i > lengthChar) {
           longestChar = charArray[i];
           lengthChar = j - i;
         }
-
-        i = j;
-        j++;
       }
     }
+    // If J reaches a new letter, check if the letter and amount is greater than the previously recorded value. If so, overwrite the value.
+    else if (charArray[j] != charArray[i]) {
+      if (j - i > lengthChar) {
+        longestChar = charArray[i];
+        lengthChar = j - i;
+      }
 
-    // Print end result.
-    System.out.println(longestChar + " " + lengthChar);
-    // Arch Unit 4a Complete :D
+      i = j;
+      j++;
+    }
   }
+
+  // Print end result.
+  System.out.println(longestChar + " " + lengthChar);
+
 }
 ```
 
