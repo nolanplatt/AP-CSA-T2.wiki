@@ -6,6 +6,14 @@
 ### Bug: Calling Other Classes
 * I realized I couldn't call the methods inside the individual FRQ classes using objects, then I realized the methods inside were static. Since static methods don't belong to the object, but to the class, I needed to use the Class itself to call the methods within.
 ### Topic: Scanner + Passing Objects
+```
+// Incorrect
+Unit1 unitOneObj = new Unit1();
+unitOneObj.process();
+
+// Static
+Unit1.process();
+```
 * Setting up a scanner:
 ```
 import java.util.Scanner;
@@ -17,13 +25,13 @@ String input = scanObj.nextLine();
 ```
 class Main {
   public static void main(String[] args) {
-    Unit2.process(scanObj);
+    Unit1.process(scanObj);
   }
 }
 
-class Unit2 {
+class Unit1 {
   public static void process(Scanner scanObj) {
-    int unitTwoInput = scanObj.nextLine();
+    int unitOneInput = scanObj.nextLine();
   }
 }
 ```
