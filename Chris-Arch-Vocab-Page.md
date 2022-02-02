@@ -202,10 +202,24 @@ class Arch {
   public void setArch(String input) {
     arch = input;
   }
+
+  public String getArch() {
+    return arch;
+  }
 }
 
-class Main [UNFINISHED CODE SEGMENT]
-
+class Main {
+  private static void String(args[]) {
+    Arch objectOne = new Arch();
+    Arch objectTwo = new Arch();
+    objectOne.setArch("e");
+    objectTwo.setArch("h");
+    System.out.println(objectOne.getArch);
+    // Also Prints "h" even though objectOne setArch to be "e" earlier. It would print "e" if the variable wasn't static.
+    System.out.println(objectTwo.getArch);
+    // Prints "h"
+  }
+}
 ```
 
 ### Static methods, Class methods
@@ -246,9 +260,44 @@ The tester method is used to test the class individually, purpose being to test 
 
 ### Inheritance, extends
 Class inheritance is used when desiring to use code from a different class.
+```
+class Cat extends Animal {
+
+}
+```
 
 ### Subclass constructor, super Keyword
 This keyword is often used to... not be confused by methods of the same name. Let's suppose you've got a Class called uh... cat. And it inherits things from a parent class called Animal. If they both have a method with the name of makeNoise(), and for some reason you wanted to use the Animal class' makeNoise() function, you'd use the super keyword.
+```
+public class Book {
+  private String title;
+  private String author;
+
+  public Book(String t, String a) {
+    title = t;
+    author = a;
+  }
+
+  public void printBookInfo() {
+    System.out.println(title + ", written by " + author);
+  }
+}
+```
+```
+public class PictureBook extends Book {
+  private String illustrator;
+
+  public PictureBook(String t, String a, String illustrator) {
+    title = t;
+    author = a;
+    this.illustrator = illustrator;
+  }
+
+  public void super printBookInfo() {
+    System.out.println(title + ", written by " + author + " and illustrated by " + illustrator);
+  }
+}
+```
 
 ### Overloading a method, same name different parameters
 Two methods with the same name but different parameters. You'll call whichever method matches the arguments you've provided. Example:
@@ -266,12 +315,55 @@ Providing two parameters will call the first function while only providing one p
 
 ### Overriding a method, same signature of a method
 Going back to the Cat/Animal class methods, if Animal has a method called makeNoise() and we don't want to use that function, we can create our own makeNoise() method in the Cat class in order to use that one instead.
+```
+public class Book {
+  private String title;
+  private String author;
+
+  public Book(String t, String a) {
+    title = t;
+    author = a;
+  }
+
+  public void printBookInfo() {
+    System.out.println(title + ", written by " + author);
+  }
+}
+```
+```
+public class PictureBook extends Book {
+  private String illustrator;
+
+  public PictureBook(String t, String a, String illustrator) {
+    title = t;
+    author = a;
+    this.illustrator = illustrator;
+  }
+
+  public void super printBookInfo() {
+    System.out.println(title + ", written by " + author + " and illustrated by " + illustrator);
+  }
+}
+```
 
 ### Abstract Class, Abstract Method
 Abstract Class, a class that can't be called to run on its own. It is instead used as kind of a blueprint for other classes, with classes inheriting from it if they wish to use it as a template.
+```
+abstract class Arch {
+  public void huang() {
+    System.out.println("huang");
+  }
+}
+```
 
 ### Object superclass methods: toString(), compare(), clone()
 These are methods that exist in the default Java Library that can be used to modify reference types instead of the default ==, =, +=, <= signs that are used to modify primitive types.
+```
+int a = 4;
+a.toString();
+System.out.println(a + 5);
+// Prints out 45
+```
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
 Late binding can be used to create an object that...
