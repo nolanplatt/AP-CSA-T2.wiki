@@ -93,6 +93,30 @@ double c = Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2));
 
 ## Unit 3
 
+### Topic: Boolean Expressions and if Statements
+* This was one of the simplest Units, not requiring an external class to call from. Booleans and if statements are already too basic now.
+
+### Bug: String Comparisons
+* While working on the class, I encountered a bug. 2d required two strings to be compared against each other, and to print "true" if they match and "false" if they don't. I used:
+```
+// Doesn't work.
+if (option1 == option2) {
+  System.out.println("true");
+}
+else {
+  System.out.println("false");
+}
+```
+* The code doesn't work because the "==" comparison operator only works on primitive types, like ints, doubles, or booleans. In order to compare strings, one must use the .equals() method.
+```
+if (option1.equals(option2)) {
+  System.out.println("true");
+}
+else {
+  System.out.println("false");
+}
+```
+
 ## Unit 4
 
 ## Unit 5 Part 1 (5a)
