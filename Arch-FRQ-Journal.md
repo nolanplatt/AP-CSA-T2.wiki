@@ -164,7 +164,36 @@ public static void longestStreak(String str) {
 
 ## Unit 5 Part 1 (5a)
 
+### Topic: Writing Classes
+* At this point writing classes is simple enough, it was already done in previous units so I didn't run into any issues or new experiences. It was good practice though.
+
 ## Unit 5 Part 2 (5b)
+
+### Bug: ArrayList wasn't static
+* This time, we needed to use an ArrayList and add elements to it using different objects. However, when we were asked to print out the number of items in the ArrayList, both objects printed out a value that was different than the other object.
+* I eventually figured out that the reason for this is because each object has its own instance of the ArrayList, and only added elements to its own ArrayList and counted those. The static keyword on the ArrayList could allow it to become an instance of the class instead of the objects, making only one ArrayList exist at once. That way, both objects would be adding and counting items from the same ArrayList.
+```
+static ArrayList<String> passwords = new ArrayList<String>();
+```
+
+### Feature: Input Loop
+* By using a while loop and stopping condition, I could allow the user to create as many passwords as they wanted and stop whenever.
+```
+while (running == true) {
+  System.out.println("What do you want to do?\nOptions: pwCount, pwGen, quit");
+  String SELECTION = scanObj.nextLine();
+
+  if (SELECTION.equals("pwCount")) {
+    System.out.println(pw3.pwCount());
+  }
+  else if (SELECTION.equals("pwGen")) {
+    System.out.println(pw3.pwGen());
+  }
+  else if (SELECTION.equals("quit")) {
+    running = false;
+  }
+}
+```
 
 ## Unit 6 Part 1 (6a)
 
