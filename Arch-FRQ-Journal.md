@@ -249,10 +249,19 @@ for (int i = 0; i < possibleNames.size(); i++) {
   }
 }
 ```
-* The cause of this is [CAUSE].
-* I fixed it by [EXPLANATION].
+* The cause of this is because the variable i acts as a pointer of sorts, and starts at index 0. It checks the value, and if it works, it gets printed out. Afterwards, i++ moves the pointer up to index 1. However, if it doesn't work, it deletes the value from the ArrayList. This causes each variable past it to shift down one, causing 1 -> 0, 2 -> 1, 3 -> 2, and so on. So when i++ moves the pointer to index 1, it's checking the element that used to be in index 2. The element in index 1 never got checked, since it moved to index 0 as the pointer moved to index 1.
+* One fix I thought of and actually implemented was flipping the for loop, making i start from the length of the array - 1. This way, when it deletes a value, the rest of the values don't shift over. However, I chose not to use this method because it prints the names backwards as well. It doesn't matter, but I just didn't like it.
+* Instead, I fixed it by just moving i back 1 each time it deletes an element. This way, it accounts for each element shifting over.
 ```
-[INSERT CODE]
+for (int i = 0; i < possibleNames.size(); i++) {
+  if (isUsed(possibleNames.get(i), usedNames)) {
+    possibleNames.remove(i);
+    i--; // This is used to prevent the arrayList from skipping over the next value after it removes something.
+  }
+  else {
+    System.out.println(possibleNames.get(i));
+  }
+}
 ```
 * In hindsight I could've just not removed elements from the ArrayList and avoided this whole ordeal. But what's the fun in that?
 
