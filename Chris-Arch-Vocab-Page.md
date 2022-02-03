@@ -315,6 +315,8 @@ Providing two parameters will call the first function while only providing one p
 
 ### Overriding a method, same signature of a method
 Going back to the Cat/Animal class methods, if Animal has a method called makeNoise() and we don't want to use that function, we can create our own makeNoise() method in the Cat class in order to use that one instead.
+
+Overrides the parent class of _Pal and uses the method listed to return the whether a word is a palindrome with boolean outputs(true or false)
 ```
 public class Pal_String_Reverse extends _Pal {
     public Pal_String_Reverse(String word) {
