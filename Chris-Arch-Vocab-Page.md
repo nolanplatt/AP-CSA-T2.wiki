@@ -347,10 +347,36 @@ public class Pal_String_Reverse extends _Pal {
 ### Abstract Class, Abstract Method
 Abstract Class, a class that can't be called to run on its own. It is instead used as kind of a blueprint for other classes, with classes inheriting from it if they wish to use it as a template.
 ```
-abstract class Arch {
-  public void huang() {
-    System.out.println("huang");
-  }
+public abstract class _Pal {
+    String word;
+    private String TOrF;
+    String name;
+    ArrayList<String> list;
+
+    public _Pal(String word) {
+        this.word = word;
+        this.list = new ArrayList<>();
+    }
+
+    public _Pal() {
+        this("level");
+    }
+
+
+    protected abstract void init();
+
+
+    public void setData(String results) {
+        list.add(results);
+        TOrF = results;
+    }
+
+    public static void main(String[] args) {
+        PalFor.main(null);
+        PalRecurse.main(null);
+        PalWhile.main(null);
+        Pal_String_Reverse.main(null);
+    }
 }
 ```
 
