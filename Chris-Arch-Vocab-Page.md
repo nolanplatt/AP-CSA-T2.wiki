@@ -316,35 +316,31 @@ Providing two parameters will call the first function while only providing one p
 ### Overriding a method, same signature of a method
 Going back to the Cat/Animal class methods, if Animal has a method called makeNoise() and we don't want to use that function, we can create our own makeNoise() method in the Cat class in order to use that one instead.
 ```
-public class Book {
-  private String title;
-  private String author;
+public class Pal_String_Reverse extends _Pal {
+    public Pal_String_Reverse(String word) {
+        super(word);
+    }
 
-  public Book(String t, String a) {
-    title = t;
-    author = a;
-  }
+    @Override
+    protected void init() {
+        super.name = "String Reverse Loop";
+        // creates empty builder, capacity 16
+        StringBuilder sb = new StringBuilder(word);
+        // reverse it
+        sb.reverse();
+        // return string representation of the word
+        String rev = sb.toString();
 
-  public void printBookInfo() {
-    System.out.println(title + ", written by " + author);
-  }
-}
+        // if the word is a palindrome then return true, otherwise don't
+        if (word.equals(rev)) {
+            super.setData("True");
+        }
+        else {
+            super.setData("False");
+        }
+    }
 ```
-```
-public class PictureBook extends Book {
-  private String illustrator;
 
-  public PictureBook(String t, String a, String illustrator) {
-    title = t;
-    author = a;
-    this.illustrator = illustrator;
-  }
-
-  public void super printBookInfo() {
-    System.out.println(title + ", written by " + author + " and illustrated by " + illustrator);
-  }
-}
-```
 
 ### Abstract Class, Abstract Method
 Abstract Class, a class that can't be called to run on its own. It is instead used as kind of a blueprint for other classes, with classes inheriting from it if they wish to use it as a template.
