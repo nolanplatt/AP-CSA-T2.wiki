@@ -209,7 +209,7 @@ class Arch {
 }
 
 class Main {
-  private static void String(args[]) {
+  private static void main(String args[]) {
     Arch objectOne = new Arch();
     Arch objectTwo = new Arch();
     objectOne.setArch("e");
