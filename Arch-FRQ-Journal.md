@@ -220,7 +220,41 @@ for (String word : wordArray) {
 
 ## Unit 6 Part 2 (6b)
 
+### Topic: Math
+* Math.min will return the lowest value out of all values passed into it. Math.max does the same, but with the largest value. Together, it allowed me to fill the requirement of removing the lowest and highest wages from the mean wage calculation.
+```
+public double computeBonusThreshold() {
+  for (int i = 0; i < itemsSold.length; i++) {
+    bonusThreshold += itemsSold[i];
+    minimum = Math.min(minimum, itemsSold[i]);
+    maximum = Math.max(maximum, itemsSold[i]);
+  }
+  bonusThreshold -= (minimum + maximum);
+  bonusThreshold = bonusThreshold / (itemsSold.length - 2);
+  return bonusThreshold;
+}
+```
+
 ## Unit 7
+
+### Bug: For loop combined with ArrayList removal
+* The code below was my first attempt at meeting the CollegeBoard requirement of only printing names in the ArrayList that don't exist in the existing usedNames array. However, I noticed that each time it removed a value from the ArrayList, it would skip over checking the next value.
+```
+for (int i = 0; i < possibleNames.size(); i++) {
+  if (isUsed(possibleNames.get(i), usedNames)) {
+    possibleNames.remove(i);
+  }
+  else {
+    System.out.println(possibleNames.get(i));
+  }
+}
+```
+* The cause of this is [CAUSE].
+* I fixed it by [EXPLANATION].
+```
+[INSERT CODE]
+```
+* In hindsight I could've just not removed elements from the ArrayList and avoided this whole ordeal. But what's the fun in that?
 
 ## Unit 8
 
