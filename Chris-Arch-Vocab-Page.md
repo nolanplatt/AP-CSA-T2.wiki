@@ -158,6 +158,10 @@ A while loop runs something as long as its condition is true, and doesn't run on
 * 2n^2 is complete garbage. Sometimes it's the only way though...
 
 ### Creating a Class, describe Naming Conventions
+- Lowercase is where all the letters in a word are written without any capitalization (e.g., while, if, mypackage).
+- Uppercase is where all the letters in a word are written in capitals. When there are more than two words in the name use underscores to separate them (e.g., MAX_HOURS, FIRST_DAY_OF_WEEK).
+- CamelCase (also known as Upper CamelCase) is where each new word begins with a capital letter (e.g., CamelCase, CustomerAccount, PlayingCard).
+- Mixed case (also known as Lower CamelCase) is the same as CamelCase except the first letter of the name is in lowercase (e.g., hasChildren, customerFirstName, customerLastName).
 ```
 public class NameOfClass {
     // variables and functions go here.
