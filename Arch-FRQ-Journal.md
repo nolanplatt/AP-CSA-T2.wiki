@@ -179,6 +179,8 @@ static ArrayList<String> passwords = new ArrayList<String>();
 ### Feature: Input Loop
 * By using a while loop and stopping condition, I could allow the user to create as many passwords as they wanted and stop whenever.
 ```
+boolean running = true;
+
 while (running == true) {
   System.out.println("What do you want to do?\nOptions: pwCount, pwGen, quit");
   String SELECTION = scanObj.nextLine();
