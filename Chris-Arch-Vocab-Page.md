@@ -366,7 +366,7 @@ System.out.println(a + 5);
 ```
 
 ### Late binding of object, referencing superclass object, ie Animal a = new Chicken(); Animal b = new Goat();
-Late binding can be used to create an object that...
+Apparently late binding is when the compiler doesn't have access to a superclass object, and thus can't compile it before running the code. Therefore, when the code needs to run, it gets "late binded" by the superclass object? Yeah not too sure on this one...
 ```
 Animal a = new Chicken();
 Animal b = new Goat();
