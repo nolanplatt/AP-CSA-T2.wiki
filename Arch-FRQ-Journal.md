@@ -199,6 +199,25 @@ while (running == true) {
 
 ## Unit 6 Part 1 (6a)
 
+### Topic: Array
+```
+String[] wordArray = {"ten", "fading", "post", "card", "thunder", "hinge", "trailing", "batting"};
+```
+
+### Topic: Enhanced For Loop
+```
+// Enhanced For Loop
+for (String word : wordArray) {
+  // If the word ends in "ing", print it.
+  if (word.endsWith("ing")) {
+    System.out.println(word);
+  }
+}
+```
+
+### Topic: String Ops (.endsWith)
+* .endsWith() is a conditional statement for Strings similar to .compare() or .equals(), but it just detects the suffix of the String. Or whatever gets put in as an argument.
+
 ## Unit 6 Part 2 (6b)
 
 ## Unit 7
