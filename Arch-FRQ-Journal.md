@@ -267,6 +267,91 @@ for (int i = 0; i < possibleNames.size(); i++) {
 
 ## Unit 8
 
+### Topic: 2D Array
+```
+Plot[][] farmPlots = {
+      {new Plot("corn", 20), new Plot("corn", 30), new Plot("peas", 10)}, 
+      {new Plot("peas", 30), new Plot("corn", 40), new Plot("corn", 62)}, 
+      {new Plot("wheat", 10), new Plot("corn", 50), new Plot("rice", 30)}, 
+      {new Plot("corn", 55), new Plot("corn", 30), new Plot("peas", 30)}};
+```
+
+### Topic: Plot Data Type!?
+* The new Plot class created has no functions on its own, rather, it seems to just contain two data types. The Plot class consists of a String combined with an int, and it only has a constructor, and a function to return either the String or the int. This makes it more similar to some kind of tuple data type than a class.
+
+### Bug: toString() prints out the Array address
+* I realized that when trying to print out an element or index of the 2D Array with type Plot, that it returns an array address. This makes sense, as I'm trying to print out both a String and int at the same time, which won't work. However, not even the .toString() method fixed the issue! (Did you know that trying to print an array implicitly uses the .toString() method already?)
+* Normally if an array has a data type of String, printing it out normally will return the array address. Using the .toString() method will allow it to return the String instead of the address.
+* I then realized that I could overwrite the .toString() class within the Plot class, making it combine the String and int variables and return a string that contains both values. I could even specify the format of the string, allowing it to look like whatever I wanted!
+```
+public class Plot {
+  private String cropType;
+  private int cropYield;
+
+  // Prevents the address of the array from being printed out.
+  public String toString() {
+    return (cropType + ", " + cropYield);
+  }
+}
+```
+```
+public class ExperimentalFarm {
+  private Plot[][] farmPlots;
+
+  // This way I can return position of the array instead of the value.
+  private int highestYieldRow = -1;
+  private int highestYieldColumn = -1;
+  public int getHighestYieldRow() {
+    return highestYieldRow;
+  }
+  public int getHighestYieldColumn() {
+    return highestYieldColumn;
+  }
+
+  public ExperimentalFarm(Plot[][] p) {
+    farmPlots = p;
+  }
+
+  // Returns the plot with the highest yield for a given crop type, as described in part (a).
+  public Plot getHighestYield(String c) {
+    // Setting it to -1 at the start in order to see if it doesn't change.
+    highestYieldRow = -1;
+    highestYieldColumn = -1;
+
+    int highestYield = 0;
+
+    for (int i = 0; i < farmPlots.length; ++i) {
+      for(int j = 0; j < farmPlots[i].length; ++j) {
+        if (c.equals(farmPlots[i][j].getCropType())) {
+          if (farmPlots[i][j].getCropYield() >= highestYield) {
+            highestYieldRow = i;
+            highestYieldColumn = j;
+            highestYield = farmPlots[i][j].getCropYield();
+          }
+        }
+      }
+    }
+    
+    // If the program did not find any of the selected crop (highestYieldRow didn't change from it's starting value), return null. Otherwise, return the Plot array and indexes.
+    if (highestYieldRow == -1 || highestYieldColumn == -1) {
+      return null;
+    }
+    else {
+      return farmPlots[highestYieldRow][highestYieldColumn];
+    }
+  }
+}
+```
+```
+class Unit8 {
+  public static void printPlotLocation(ExperimentalFarm farm) {
+    if (farm.getHighestYieldRow() != -1) {
+          System.out.println("Plot[" + farm.getHighestYieldRow() + "][" + farm.getHighestYieldColumn() + "]");
+    }
+  }
+}
+```
+
 ## Unit 9 Part 1 (9a)
 
 ## Unit 9 Part 2 (9b)
