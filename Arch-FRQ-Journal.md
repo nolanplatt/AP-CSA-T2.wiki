@@ -1,5 +1,16 @@
 # Arch FRQ Journal
 
+## How to run FRQs
+
+### Link to Replit
+[Arch's FRQ Menu](https://replit.com/@ArchHuang/Archs-FRQ-Menu)
+
+### How to run
+1. Click the green "Run" button at the top.
+1. Type in a number when prompted, matching the examples listed.
+1. Input what the FRQ asks
+1. Success! The program will loop back to step 2. Type "quit" in order to exit the program.
+
 ## Overall Main Class
 
 ### Topic: Calling Other Classes (objects vs. static)
