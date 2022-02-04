@@ -411,7 +411,34 @@ PictureBook.java:4: error: constructor Book in class Book cannot be applied to g
 1 error
 exit status 1
 ```
-* ...excuse me? What is this?
+* ...excuse me? What is this? Well, apparently is was due to the Book class not having a default constructor to work with, complaining that I couldn't just create a new constructor in PictureBook with 3 arguments overwriting the Book's constructor with 2 arguments.
+* I fixed this issue after a long time of trial and error. Turns out, I just needed a default constructor within the Book class. That fixed the issue, although I'm not 100% sure what went on behind the scenes. Oh well, as they say, "If it works, it works".
+```
+public class Book {
+  // private String title;
+  // private String author;
+  protected String title;
+  protected String author;
+
+  public Book(String t, String a) {
+    title = t;
+    author = a;
+  }
+
+  // Explicitly defines the Book() default constructor in order to not have an error.
+  public Book() {
+    title = "";
+    author = "";
+  }
+
+  public void printBookInfo() {
+    System.out.println(title + ", written by " + author);
+  }
+}
+```
+
+### Bug: toString() prints out the ArrayList address
+* Yeah, same issue as Unit 8. I just fixed it again by adding the .toString() overriding method to both the Book and PictureBook classes.
 
 ## Unit 9 Part 2 (9b)
 
