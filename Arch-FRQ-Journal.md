@@ -365,6 +365,54 @@ class Unit8 {
 
 ## Unit 9 Part 1 (9a)
 
+### Topic: Inheritance
+* Inheritance. The Book class was created with a title and author, while a PictureBook class was created that had a title, author, AND illustrator. I also changed the private variables in Book to protected, that way child classes like PictureBook can access them. Not too bad, unless...
+```
+public class Book {
+  // private String title;
+  // private String author;
+  protected String title;
+  protected String author;
+
+  public Book(String t, String a) {
+    title = t;
+    author = a;
+  }
+
+  public void printBookInfo() {
+    System.out.println(title + ", written by " + author);
+  }
+}
+```
+```
+public class PictureBook extends Book {
+  private String illustrator;
+
+  public PictureBook(String t, String a, String illustrator) {
+    title = t;
+    author = a;
+    this.illustrator = illustrator;
+  }
+
+  public void printBookInfo() {
+    System.out.println(title + ", written by " + author + " and illustrated by " + illustrator);
+  }
+}
+```
+
+### Bug: [Java] Implicit super constructor Book() is undefined. Must explicitly invoke another constructor
+```
+PictureBook.java:4: error: constructor Book in class Book cannot be applied to given types;
+  public PictureBook(String t, String a, String illustrator) {
+                                                             ^
+  required: String,String
+  found: no arguments
+  reason: actual and formal argument lists differ in length
+1 error
+exit status 1
+```
+* ...excuse me? What is this?
+
 ## Unit 9 Part 2 (9b)
 
 ## Unit 10
