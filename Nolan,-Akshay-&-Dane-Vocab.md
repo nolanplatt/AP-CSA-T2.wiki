@@ -423,13 +423,21 @@ Color blue = new Tiger();
 Different forms or versions of original/parent classes. An example is inheriting some things from our abstracted class and then changing it. 
 
 ```java
-abstract class Human {
-  public abstract void humanYell();
+class Animal {
+  public void animalSound() {
+    System.out.println("The animal makes a sound");
+  }
 }
 
-class Soham extends Human {
-  public void humanYell() {
-    System.out.println("AAUAHHHHH");
+class Pig extends Animal {
+  public void animalSound() {
+    System.out.println("The pig says: wee wee");
+  }
+}
+
+class Dog extends Animal {
+  public void animalSound() {
+    System.out.println("The dog says: bow wow");
   }
 }
 ```
