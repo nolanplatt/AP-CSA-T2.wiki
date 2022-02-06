@@ -3,6 +3,7 @@
 
 <h1>FRQ2 Using Objects</h1>
 <h2>Create a Method (Class Function)</h2>
+
 ```
 public void display() {
  System.out.println(sequence); //prints sequence
