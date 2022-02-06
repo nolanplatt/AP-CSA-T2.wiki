@@ -66,8 +66,9 @@ public void invite(String guest)
 ```
 
 <h1>FRQ6 Array</h1>
-Arrays have set lengths
-Arraylists do not have set lengths (more similar to a python list)
+<h2>Arrays have set lengths
+Arraylists do not have set lengths (more similar to a python list)<h2>
+
 ```
 ArrayList<String> list = new ArrayList<String>();
 
@@ -75,37 +76,44 @@ list.add(userWord);
 list.add(userWord2);
 ```
 
-FRQ7 ArrayList
-Arraylists are objects
-List is not
+<h1>FRQ7 ArrayList</h1>
+<h2>Arraylists are objects
+List is not</h2>
+
 ```
 import java.util.ArrayList;
+```
 
-Since arraylists are objects, they have methods
+<h2>Since arraylists are objects, they have methods
 Lists do not use methods
-Ex: Adding to an arraylist requires a method
+Ex: Adding to an arraylist requires a method<h2>
+
+```
 ArrayList<String> possibleNames = new ArrayList<String>();
 possibleNames.add("test");
 ```
 
-FRQ8 2D Array
+<h1>FRQ8 2D Array</h1>
 
 
 
-FRQ9 Inheritance
-Subclass (child) extends main (parent) class
+<h1>FRQ9 Inheritance</h1>
+<h2>Subclass (child) extends main (parent) class</h2>
+
 ```
 public class frq9_sub extends frq9 {
  ...
 }
 ```
 
-Super allows subclass to refer to parent class (variables, methods, etc)
+<h2>Super allows subclass to refer to parent class (variables, methods, etc)</h2>
+
 ```
 super(title, author);
 ```
 
-Subclass inherits attributes from main class
+<h2>Subclass inherits attributes from main class</h2>
+
 ```
 public class frq9_sub extends frq9 {
     private String illustrator;
@@ -116,8 +124,9 @@ public class frq9_sub extends frq9 {
     }
 ```
 
-FRQ10 Recursion
-Recursive function calls itself until condition is met
+<h1>FRQ10 Recursion</h1>
+<h2>Recursive function calls itself until condition is met</h2>
+
 ```
 public class frq9_sub extends frq9 {
     private String illustrator;
