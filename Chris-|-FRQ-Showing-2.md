@@ -1,30 +1,30 @@
 <h3> <a href="https://replit.com/@ChristopherRub3/Chris-CollegeBoard-FRQs?embed=true"> Replit Code </a> </h1>
 
 
-FRQ2 Using Objects
-Create a Method (Class Function)
+<h1>FRQ2 Using Objects</h1>
+<h2>Create a Method (Class Function)</h2>
 ```
 public void display() {
  System.out.println(sequence); //prints sequence
 }
 ```
 
-Initialize Class (Create an object from a class)
+<h2>Initialize Class (Create an object from a class)</h2>
 ```
 LightSequence GradShow = new LightSequence("0101 0101 0101");
 ```
 
-Call object method
+<h2>Call object method</h2>
 ```
 String resultSeq = GradShow.insertSegment("1111 1111", 4);
 ```
 
-FRQ3 Boolean Expressions and if Statements
+<h1>FRQ3 Boolean Expressions and if Statements</h1>
 
 
-FRQ4 Iteration
-While loop (Repeats until a condition is met)
-Condition contains a compound boolean statement
+<h1>FRQ4 Iteration</h1>
+<h2>While loop (Repeats until a condition is met)
+Condition contains a compound boolean statement</h2>
 ```
 while (round <= maxRounds && p1coins >= 3 && p2coins >= 3) {
  ...
