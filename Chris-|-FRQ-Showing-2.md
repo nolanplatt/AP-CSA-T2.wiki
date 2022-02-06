@@ -5,15 +5,15 @@
 <h2>Create a Method (Class Function)</h2>
 
 ```Java
-public void display() {
- System.out.println(sequence); //prints sequence
-}
+    public void display() {
+        System.out.println(this.seq);
+    }
 ```
 
 <h2>Initialize Class (Create an object from a class)</h2>
 
 ```Java
-LightSequence GradShow = new LightSequence("0101 0101 0101");
+LightSeq GradShow = new LightSeq("0101 0101 0101");
 ```
 
 <h2>Call object method</h2>
@@ -41,18 +41,18 @@ while (round <= maxRounds && p1coins >= 3 && p2coins >= 3) {
 Without getter variable would not be accessible outside of the class</h2>
 
 ```Java
-public String getHostName(){
- return hostName;
-}
+  public void setAddress(String a) {
+    address = a;
+  }
 ```
 
 <h2>Setter mutates class variable</h2>
 
 ```Java
-public void setAddress(String address)
-{
- this.address = address;
-}
+  public void Invitation(String a) {
+    address = a;
+    hostName = "Host";
+  }
 ```
 
 <h2>void methods do not accept a return
@@ -76,6 +76,19 @@ list.add(userWord);
 list.add(userWord2);
 ```
 
+<h2> Enchanced for loops iterates through entire array without need for multiple statements </h2>
+
+```Java
+    for (String word : words) {
+
+      // checks to see if suffix of word contains "ing"
+        if (word.endsWith("ing")){
+          // if word contains "ing" then prints that word
+          System.out.println(String.valueOf(index++)+": " + word);
+        }
+    }
+```
+
 <h1>FRQ7 ArrayList</h1>
 <h2>Arraylists are objects
 List is not</h2>
@@ -84,24 +97,28 @@ List is not</h2>
 import java.util.ArrayList;
 ```
 
-<h2>Since arraylists are objects, they have methods
+<h2>Since ArrayLists are objects, they have methods
 Lists do not use methods
-Ex: Adding to an arraylist requires a method</h2>
+Ex: Adding to an ArrayList requires a method</h2>
 
 ```Java
-ArrayList<String> possibleNames = new ArrayList<String>();
+private ArrayList<String> possibleNames;
 possibleNames.add("test");
 ```
 
 <h1>FRQ8 2D Array</h1>
 
-
-
-<h1>FRQ9 Inheritance</h1>
-<h2>Subclass (child) extends main (parent) class</h2>
+<h2> create/initialize 2d array </h2>
 
 ```Java
-public class frq9_sub extends frq9 {
+    Plot[][] plots = { { p1, p2, p3 }, { p4, p5, p6 }, { p7, p8, p9 }, { p10, p11, p12 } };
+```
+
+<h1>FRQ9 Inheritance</h1>
+<h2>Subclass (child) extends parent class</h2>
+
+```Java
+public class Herbivore extends Animal {
  ...
 }
 ```
@@ -115,10 +132,10 @@ super(title, author);
 <h2>Subclass inherits attributes from main class</h2>
 
 ```Java
-public class frq9_sub extends frq9 {
+public class BookListing extends Book {
     private String illustrator;
 
-    public frq9_sub(String title, String author, String illustrator) {
+    public BookListing(String title, String author, String illustrator) {
         super(title, author);
         this.illustrator = illustrator;
     }
@@ -128,17 +145,11 @@ public class frq9_sub extends frq9 {
 <h2>Recursive function calls itself until condition is met</h2>
 
 ```Java
-public class frq9_sub extends frq9 {
-    private String illustrator;
-
-    public frq9_sub(String title, String author, String illustrator) {
-        super(title, author);
-        this.illustrator = illustrator;
+  public static int GCF(int a, int b) {
+    if (b == 0) {
+      return a;
+    } else {
+      return (GCF(b, a % b));
     }
-
-//Condition is called a "base case"
-int temp = x % y;
-if(temp == 0){
- return y;
-}
+  }
 ```
