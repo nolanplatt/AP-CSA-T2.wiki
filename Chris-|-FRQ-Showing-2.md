@@ -1,1 +1,127 @@
 <h3> <a href="https://replit.com/@ChristopherRub3/Chris-CollegeBoard-FRQs?embed=true"> Replit Code </a> </h1>
+
+
+FRQ2 Using Objects
+Create a Method (Class Function)
+```
+public void display() {
+ System.out.println(sequence); //prints sequence
+}
+```
+
+Initialize Class (Create an object from a class)
+```
+LightSequence GradShow = new LightSequence("0101 0101 0101");
+```
+
+Call object method
+```
+String resultSeq = GradShow.insertSegment("1111 1111", 4);
+```
+
+FRQ3 Boolean Expressions and if Statements
+
+
+FRQ4 Iteration
+While loop (Repeats until a condition is met)
+Condition contains a compound boolean statement
+```
+while (round <= maxRounds && p1coins >= 3 && p2coins >= 3) {
+ ...
+}
+```
+
+FRQ5 Writing Classes
+Getter allows private variables to be called
+Without getter variable would not be accessible outside of the class
+```
+public String getHostName(){
+ return hostName;
+}
+```
+
+Setter mutates class variable
+```
+public void setAddress(String address)
+{
+ this.address = address;
+}
+```
+
+void methods do not accept a return
+classes with other method types require a return, and return a value
+```
+public void invite(String guest)
+{
+ System.out.println("Dear "+ this.hostName +", please attend my event at "+ this.address +". See you then, "+ guest + ".");
+}
+```
+
+FRQ6 Array
+Arrays have set lengths
+Arraylists do not have set lengths (more similar to a python list)
+```
+ArrayList<String> list = new ArrayList<String>();
+
+list.add(userWord);
+list.add(userWord2);
+```
+
+FRQ7 ArrayList
+Arraylists are objects
+List is not
+```
+import java.util.ArrayList;
+
+Since arraylists are objects, they have methods
+Lists do not use methods
+Ex: Adding to an arraylist requires a method
+ArrayList<String> possibleNames = new ArrayList<String>();
+possibleNames.add("test");
+```
+
+FRQ8 2D Array
+
+
+
+FRQ9 Inheritance
+Subclass (child) extends main (parent) class
+```
+public class frq9_sub extends frq9 {
+ ...
+}
+```
+
+Super allows subclass to refer to parent class (variables, methods, etc)
+```
+super(title, author);
+```
+
+Subclass inherits attributes from main class
+```
+public class frq9_sub extends frq9 {
+    private String illustrator;
+
+    public frq9_sub(String title, String author, String illustrator) {
+        super(title, author);
+        this.illustrator = illustrator;
+    }
+```
+
+FRQ10 Recursion
+Recursive function calls itself until condition is met
+```
+public class frq9_sub extends frq9 {
+    private String illustrator;
+
+    public frq9_sub(String title, String author, String illustrator) {
+        super(title, author);
+        this.illustrator = illustrator;
+    }
+
+Condition is called a "base case"
+int temp = x % y;
+if(temp == 0){
+ return y;
+}
+```
