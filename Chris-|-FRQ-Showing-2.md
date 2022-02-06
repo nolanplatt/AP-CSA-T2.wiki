@@ -67,7 +67,7 @@ public void invite(String guest)
 
 <h1>FRQ6 Array</h1>
 <h2>Arrays have set lengths
-Arraylists do not have set lengths (more similar to a python list)<h2>
+Arraylists do not have set lengths (more similar to a python list)</h2>
 
 ```
 ArrayList<String> list = new ArrayList<String>();
