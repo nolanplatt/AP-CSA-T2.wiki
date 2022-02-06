@@ -24,6 +24,24 @@ String resultSeq = GradShow.insertSegment("1111 1111", 4);
 
 <h1>FRQ3 Boolean Expressions and if Statements</h1>
 
+<h2> if - else if - else Statements </h2>
+<p> if previous "if" statement is not fulfilled, move onto else if </p>
+<p> if "else if" and "if" statements not fulfilled, move to else statement and continue </p>
+
+```Java
+      if (new2 == 1) {
+        ...
+      } else if (new2 == 2) {
+        ...
+      } else if (new2 == 3) {
+        ...
+      } else {
+        ...
+      }
+    } else if (bool == false) {
+      ...
+    }
+```
 
 
 <h1>FRQ4 Iteration</h1>
@@ -108,7 +126,12 @@ possibleNames.add("test");
 
 <h1>FRQ8 2D Array</h1>
 
-<h2> create/initialize 2d array </h2>
+<h2> Declare compound boolean variable </h2>
+```Java
+private frq8[][] farmPlots;
+```
+
+<h2> Initialize 2D Array </h2>
 
 ```Java
     Plot[][] plots = { { p1, p2, p3 }, { p4, p5, p6 }, { p7, p8, p9 }, { p10, p11, p12 } };
