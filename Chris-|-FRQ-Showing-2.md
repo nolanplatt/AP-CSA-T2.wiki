@@ -86,7 +86,7 @@ import java.util.ArrayList;
 
 <h2>Since arraylists are objects, they have methods
 Lists do not use methods
-Ex: Adding to an arraylist requires a method<h2>
+Ex: Adding to an arraylist requires a method</h2>
 
 ```
 ArrayList<String> possibleNames = new ArrayList<String>();
