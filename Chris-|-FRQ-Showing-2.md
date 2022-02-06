@@ -127,7 +127,7 @@ public class frq9_sub extends frq9 {
 <h1>FRQ10 Recursion</h1>
 <h2>Recursive function calls itself until condition is met</h2>
 
-```
+```Java
 public class frq9_sub extends frq9 {
     private String illustrator;
 
@@ -136,7 +136,7 @@ public class frq9_sub extends frq9 {
         this.illustrator = illustrator;
     }
 
-Condition is called a "base case"
+//Condition is called a "base case"
 int temp = x % y;
 if(temp == 0){
  return y;
