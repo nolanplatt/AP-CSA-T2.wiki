@@ -128,7 +128,7 @@ possibleNames.add("test");
 
 <h2> Declare compound boolean variable </h2>
 ```Java
-private frq8[][] farmPlots;
+   private Plot[][] farmPlots;
 ```
 
 <h2> Initialize 2D Array </h2>
