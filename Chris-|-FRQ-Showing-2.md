@@ -11,11 +11,13 @@ public void display() {
 ```
 
 <h2>Initialize Class (Create an object from a class)</h2>
+
 ```
 LightSequence GradShow = new LightSequence("0101 0101 0101");
 ```
 
 <h2>Call object method</h2>
+
 ```
 String resultSeq = GradShow.insertSegment("1111 1111", 4);
 ```
@@ -23,25 +25,29 @@ String resultSeq = GradShow.insertSegment("1111 1111", 4);
 <h1>FRQ3 Boolean Expressions and if Statements</h1>
 
 
+
 <h1>FRQ4 Iteration</h1>
 <h2>While loop (Repeats until a condition is met)
 Condition contains a compound boolean statement</h2>
+
 ```
 while (round <= maxRounds && p1coins >= 3 && p2coins >= 3) {
  ...
 }
 ```
 
-FRQ5 Writing Classes
-Getter allows private variables to be called
-Without getter variable would not be accessible outside of the class
+<h1>FRQ5 Writing Classes</h1>
+<h2>Getter allows private variables to be called
+Without getter variable would not be accessible outside of the class</h2>
+
 ```
 public String getHostName(){
  return hostName;
 }
 ```
 
-Setter mutates class variable
+<h2>Setter mutates class variable</h2>
+
 ```
 public void setAddress(String address)
 {
@@ -49,8 +55,9 @@ public void setAddress(String address)
 }
 ```
 
-void methods do not accept a return
-classes with other method types require a return, and return a value
+<h2>void methods do not accept a return
+classes with other method types require a return, and return a value</h2>
+
 ```
 public void invite(String guest)
 {
@@ -58,7 +65,7 @@ public void invite(String guest)
 }
 ```
 
-FRQ6 Array
+<h1>FRQ6 Array</h1>
 Arrays have set lengths
 Arraylists do not have set lengths (more similar to a python list)
 ```
