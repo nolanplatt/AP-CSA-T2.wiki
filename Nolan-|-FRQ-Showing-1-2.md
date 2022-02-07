@@ -25,3 +25,14 @@ Nolan Platt / AP Computer Science A
 * ArrayList.get()
 * .size() vs .length()
 * .remove()
+7. Unit 8
+* Multidimensional arrays/analysis
+* Utilization of "i" & "j" in nested for loops
+* When and where to use nested for loops? -> almost always utilized for multidimensional arrays, but can be used for other cases that require simultaneous or row/column sorting or searching.
+8. Unit 9
+* Extends & super class -> can **only** use .super() when we are inside a child class and declaring variables. In layman's terms, it is to prevent redundancy and clean up unnecessary code
+* Utilizing strings when printing things and including variables.. e.g. System.out.println("Hello, I am " + name + "!");
+9. Unit 10
+* Math class (math.gcf)
+* Modulo (%) -> remainder after division, useful for preventing redundancy or unnecessary code to find remainder (r).
+* "/" -> represents division in Java.
