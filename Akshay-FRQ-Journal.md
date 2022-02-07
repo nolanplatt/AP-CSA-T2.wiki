@@ -78,3 +78,30 @@ public Plot getHighestYield(String c)
     return highestYieldPlot;
 }
 ```
+
+## Unit 9
+
+- Extending classes (sub/child classes of parent classes)
+- `@Override` to change contents of different methods
+
+```java
+        public void printBookInfo() {
+            System.out.println(title + ", written by " + author);
+        }
+```
+
+[ BECOMES --> ]
+
+```java
+        @Override
+        public void printBookInfo() {
+            System.out.println(title + ", written by " + author + " and illustrated by " + illustrator);
+        }
+```
+
+- use `super()` in order to setup variables and carry over constructor values without having messy code:
+```java
+        public Herbivore(String s, String n) {
+            super("herbivore", s, n); // You can pass directly into the super(), without having an intermediary variable if something always stays the same
+        }
+```
