@@ -90,7 +90,7 @@ public Plot getHighestYield(String c)
         }
 ```
 
-[ BECOMES --> ]
+###### BECOMES -->
 
 ```java
         @Override
@@ -101,7 +101,21 @@ public Plot getHighestYield(String c)
 
 - use `super()` in order to setup variables and carry over constructor values without having messy code:
 ```java
-        public Herbivore(String s, String n) {
-            super("herbivore", s, n); // You can pass directly into the super(), without having an intermediary variable if something always stays the same
-        }
+public Herbivore(String s, String n) {
+    super("herbivore", s, n); // You can pass directly into the super(), without having an intermediary variable if something always stays the same
+} 
+```
+
+## Unit 10
+- use of `%` operator, returns remainder of division of two integers
+- recursion of `gcf` function until simplified numbers found
+```java
+public  int gcf(int a, int b) {
+    if( (a % b) == 0) {
+        return b;
+    } else if ( ( a % b) != 0) {
+        return gcf(b, a%b);
+    }
+    return 0;
+}
 ```
