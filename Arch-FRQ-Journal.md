@@ -438,8 +438,55 @@ public class Book {
 ```
 
 ### Bug: toString() prints out the ArrayList address
-* Yeah, same issue as Unit 8. I just fixed it again by adding the .toString() overriding method to both the Book and PictureBook classes.
+* Same issue as Unit 8. I just fixed it again by adding the .toString() overriding method to both the Book and PictureBook classes.
 
 ## Unit 9 Part 2 (9b)
 
+### Topic: Inheritance
+* The protected variable only allows child classes to use it. In comparison, private allows no other class while public allows all classes.
+* The extends keyword brings all the methods and attributes (except private ones) from the parent class. Inheritance!
+```
+public class Animal {
+  protected String diet;
+  protected String species;
+  protected String name;
+}
+
+public class Herbivore extends Animal {
+  public Herbivore(String species, String name) {
+    diet = "herbivore";
+    this.species = species;
+    this.name = name;
+  }
+}
+```
+* I didn't really use late binding, although I could've. It's when you create an object from a parent class, but use a constructor from a child class.
+```
+// What I used:
+Herbivore gary = new Herbivore("giraffe", "Gary");
+
+// Late Binding (I didn't use this one)
+Animal gary = new Herbivore("giraffe", "Gary");
+```
+
+### Bug: [Java] Implicit super constructor Book() is undefined. Must explicitly invoke another constructor
+* Same issue as Unit 9 Part 1 (9a). Same solution.
+
 ## Unit 10
+
+### Topic: Recursion
+* Calling the function inside of the function, running it over and over until returning something (breaking out of the function). The rest of the code in the function will stop if the function gets called inside the function, only continuing to run after the recursion is over.
+* For example if I have a function that [increases a by 1] [calls itself (until a is greater than 5)] [increases b by 2], the program will FIRST increase a by one 5 times, ONLY THEN start adding 2 to b for as many times as the function was ran.
+* This is a really neat greatest common factor algorithm that college board provided the logic for. I coded it based on the logic, and found it really cool that the swapping of a and b while modulating the second parameter causes an implicit sorting of the two numbers, then recursively finds the greatest common factor by getting the remainder of the larger value.
+```
+public static int gcf(int a, int b) {
+  int c = -1;
+  if (a % b == 0) {
+    c = b;
+  }
+  else {
+    c = gcf(b, a % b);
+  }
+  return c;
+}
+```
