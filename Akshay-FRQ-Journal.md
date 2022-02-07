@@ -55,3 +55,26 @@ EX: `if (word.substring(word.length() - 3).equals(str)) {`
     }
 
 ```
+
+## Unit 8
+- use of multidimensional arrays
+- nested for loops used to iterate through 2D array:
+```java
+public Plot getHighestYield(String c)
+
+{
+    Plot highestYieldPlot = null;
+    int highest = -1;
+
+    for (int i = 0; i < 4; i++) {
+        for (int n = 0; n < 3; n++) {
+            if (farmPlots[i][n].getCropType().equals(c) && (farmPlots[i][n].getCropYield() > highest) ) {
+                highest = farmPlots[i][n].getCropYield();
+                highestYieldPlot = farmPlots[i][n];
+            }
+        }
+    }
+
+    return highestYieldPlot;
+}
+```
