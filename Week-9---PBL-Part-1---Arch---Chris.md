@@ -4,5 +4,6 @@
 
 <p> Final program code (created independently or collaboratively) </p>
 - A video that displays the running of your program and demonstrates functionality you developed (independent)
+
 - Wiki with design ideas and usage (created independently)
 <p> This weeks grading will be focussed on idea, breakdown, and having three distinct deliveries toward that plan (Phase 1, Phase 2, Final).  This weeks grading Phase 1 should have design, code plan, and how idea fits into general project. </p>
