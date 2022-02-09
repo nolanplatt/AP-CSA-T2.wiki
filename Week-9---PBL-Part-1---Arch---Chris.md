@@ -11,11 +11,21 @@
 
 <h2> Ideas </h2>
 
-- 
-- 
+- nutrition quiz
+- recruitment page(needs login/signup)
+- request for recruiting athletes
+- scoreboards
 
 <h2> Breakdown </h2>
 
+- 
+- 
+- 
+- 
 
 <h2> Deliveries </h2>
 
+- 
+- 
+- 
+- 
