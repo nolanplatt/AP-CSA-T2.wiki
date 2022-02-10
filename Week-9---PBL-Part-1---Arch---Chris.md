@@ -81,4 +81,4 @@ HTML element (IN HTML):
 - 
 <h3> scoreboards </h3>
 
-- 
+- Code Plan, Design, and How it fits into the general project
