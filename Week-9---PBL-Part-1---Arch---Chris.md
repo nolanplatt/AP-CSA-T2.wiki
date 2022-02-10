@@ -44,7 +44,7 @@ HTML input to Java (IN HTML):
 Receive HTML from Java (IN JAVA):
 ```
 @GetMapping("/[name of html page]")
-    public String greeting(@RequestParam(name= "[html variable you wish to send to java", required=false, defaultValue="[default value of java variable]") String [java variable], Model model) {
+    public String greeting(@RequestParam(name= "[html variable you wish to send to java]", required=false, defaultValue="[default value of html variable if the user didn't input anything]") String [java variable], Model model) {
 ```
 Add HTML elements in Java (IN JAVA):
 ```
