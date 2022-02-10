@@ -12,6 +12,7 @@
 <h2> Ideas </h2>
 
 - nutrition quiz
+- nutrition information page (BMI, nutrition, how to find it, etc.)
 - recruitment page(needs login/signup)
 - request for recruiting athletes(use database recruitment check)
 - scoreboards
