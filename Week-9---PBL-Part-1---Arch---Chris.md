@@ -29,6 +29,12 @@ Calling Javascript function from HTML Button (IN HTML):
 <button class="btn" onclick="[function name]()">
   [name of button]
 </button>
+
+or
+
+<button class="btn" onclick=[function name]();>
+  [name of button]
+</button>
 ```
 Code Snippet that receives the HTML input (IN JAVASCRIPT):
 ```
