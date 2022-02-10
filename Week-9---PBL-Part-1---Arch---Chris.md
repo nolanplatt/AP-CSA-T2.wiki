@@ -13,7 +13,7 @@
 
 - nutrition quiz
 - recruitment page(needs login/signup)
-- request for recruiting athletes
+- request for recruiting athletes(use database recruitment check)
 - scoreboards
 
 <h2> Breakdown </h2>
