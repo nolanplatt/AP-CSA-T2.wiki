@@ -18,7 +18,7 @@
 
 <h2> Breakdown </h2>
 
-### MVC (Javascript to HTML)
+### MVC (Javascript + HTML)
 Calling Javascript function from HTML (IN HTML):
 ```
 <button class="btn" onclick=[function name]();>
@@ -34,6 +34,30 @@ function [function name]() {
 HTML element (IN HTML):
 ```
 <p id="[html element]"></p>
+```
+
+### MVC (Java + HTML)
+HTML input to Java (IN HTML):
+```
+<input name="[html variable you wish to send to java]" id="wHaTeVeR" autocomplete="off" autofocus>
+```
+Receive HTML from Java (IN JAVA):
+```
+@GetMapping("/quiz")
+    public String greeting(@RequestParam(name= "[html variable you wish to send to java", required=false, defaultValue="[default value of java variable]") String [java variable], Model model) {
+```
+Send information back to HTML (IN JAVA):
+```
+// backend code
+// adds one html element to a list (you can do more)
+model.addAttribute("[html element]", "[stuff to display]");
+// more backend code
+// sends all the html elements back
+return "[name of html page]";
+```
+HTML element (IN HTML):
+```
+<p th:text="${[html element]}"></p>
 ```
 
 <h2> Deliveries </h2>
