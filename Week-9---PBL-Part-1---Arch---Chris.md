@@ -20,15 +20,15 @@
 <h2> Breakdown </h2>
 
 ### MVC (Javascript + HTML)
+Calling Javascript function from HTML input (IN HTML):
+```
+<input id="[javascript variable]" placeholder="wHaTeVer"><br>
+```
 Calling Javascript function from HTML Button (IN HTML):
 ```
 <button class="btn" onclick=[function name]();>
   [name of button]
 </button>
-```
-Calling Javascript function from HTML input (IN HTML):
-```
-<input id="[javascript variable]" placeholder="wHaTeVer"><br>
 ```
 Code Snippet that receives the HTML input (IN JAVASCRIPT):
 ```
