@@ -18,7 +18,7 @@
 
 <h2> Breakdown </h2>
 
-- MVC (Javascript to HTML)
+### MVC (Javascript to HTML)
 Calling Javascript function from HTML (IN HTML):
 ```
 <button class="btn" onclick=[function name]();>
@@ -35,9 +35,6 @@ HTML element (IN HTML):
 ```
 <p id="[html element]"></p>
 ```
-- 
-- 
-- 
 
 <h2> Deliveries </h2>
 
