@@ -43,7 +43,7 @@ HTML input to Java (IN HTML):
 ```
 Receive HTML from Java (IN JAVA):
 ```
-@GetMapping("/quiz")
+@GetMapping("/[name of html page]")
     public String greeting(@RequestParam(name= "[html variable you wish to send to java", required=false, defaultValue="[default value of java variable]") String [java variable], Model model) {
 ```
 Add HTML elements in Java (IN JAVA):
