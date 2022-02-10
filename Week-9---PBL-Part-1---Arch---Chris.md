@@ -26,7 +26,7 @@ Calling Javascript function from HTML input (IN HTML):
 ```
 Calling Javascript function from HTML Button (IN HTML):
 ```
-<button class="btn" onclick=[function name]();>
+<button class="btn" onclick="[function name]()">
   [name of button]
 </button>
 ```
