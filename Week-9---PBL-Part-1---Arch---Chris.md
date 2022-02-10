@@ -18,7 +18,23 @@
 
 <h2> Breakdown </h2>
 
-- 
+- MVC (Javascript to HTML)
+Calling Javascript function from HTML (IN HTML):
+```
+<button class="btn" onclick=[function name]();>
+  [name of button]
+</button>
+```
+Javascript function that returns an HTML element (IN JAVASCRIPT):
+```
+function [function name]() {
+  document.getElementById("[html element]").innerHTML = "[stuff to display]";
+}
+```
+HTML element (IN HTML):
+```
+<p id="[html element]"></p>
+```
 - 
 - 
 - 
