@@ -78,13 +78,60 @@ HTML element (IN HTML):
 
 <h3> nutrition quiz </h3>
 
-- 
+<table>
+  <tr>
+    <th>Code Plan</th>
+    <th>Design</th>
+    <th>How it fits into the general project</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 <h3> recruitment page(needs login/signup) </h3>
 
-- 
+<table>
+  <tr>
+    <th>Code Plan</th>
+    <th>Design</th>
+    <th>How it fits into the general project</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 <h3> request for recruiting athletes </h3>
 
-- 
+<table>
+  <tr>
+    <th>Code Plan</th>
+    <th>Design</th>
+    <th>How it fits into the general project</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 <h3> scoreboards </h3>
 
-- Code Plan, Design, and How it fits into the general project
+<table>
+  <tr>
+    <th>Code Plan</th>
+    <th>Design</th>
+    <th>How it fits into the general project</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
