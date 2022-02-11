@@ -130,8 +130,8 @@ HTML element (IN HTML):
     <th>How it fits into the general project</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Use Javascript for the Timer, use Java backend for team scores. Timer is Async in minutes/seconds</td>
+    <td>Two score areas: Home and Guest, can add points to each side. Timer can be set and runs asyncronously</td>
+    <td>A sample scoreboard used to simulate a real billboard during a practice game.</td>
   </tr>
 </table>
