@@ -100,9 +100,9 @@ HTML element (IN HTML):
     <th>How it fits into the general project</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>allow different types of users with signup to be a student or recruiter for recruitment, if available.</td>
+    <td>use java backend to identify user type and use it to define what their account can do</td>
+    <td>recruitment of student athletes for better opportunities.</td>
   </tr>
 </table>
 
@@ -115,9 +115,9 @@ HTML element (IN HTML):
     <th>How it fits into the general project</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>allows student users to decide who is requesting to recruit them with java for backend and javascript for updating</td>
+    <td>recruiters will be able to press a recruit button on a athlete card on a recruitment page compared with database "recruited?" data</td>
+    <td>allows student athletes to benefit from recruitment for more athletic opportunities</td>
   </tr>
 </table>
 
