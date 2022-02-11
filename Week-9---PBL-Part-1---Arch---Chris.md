@@ -91,7 +91,7 @@ HTML element (IN HTML):
   </tr>
 </table>
 
-<h3> recruitment page(needs login/signup) </h3>
+<h3> User types, recruiter or student(needs login/signup) </h3>
 
 <table>
   <tr>
