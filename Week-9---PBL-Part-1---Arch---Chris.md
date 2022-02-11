@@ -85,9 +85,9 @@ HTML element (IN HTML):
     <th>How it fits into the general project</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>All java backend code, works on if-statements and conditionals, as well as a do-while statement to randomize but also to make sure it doesn't pick the same question twice.</td>
+    <td>Text box for answer input, and a question displayed above. If they answer correctly, display "Correct!" and move on to the next randomized question. If they answer wrong, display "Wrong" and display the same question again.</td>
+    <td>This can help athletes with body education, knowing their body and how it relates to the world.</td>
   </tr>
 </table>
 
