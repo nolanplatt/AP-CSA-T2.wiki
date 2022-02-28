@@ -10,5 +10,13 @@ Wiki with design ideas and usage (created independently)
 - An example URL would look like `https://nighthawkrecruiting.tk/player?id=1`
 - Query the database with the given ID, return JSON data, JSON data is parsed and formatted into HTML to be displayed on the profile page. 
 [Example Profile Design](https://www.figma.com/file/VnCPlGrckCOZvVugTwLjHX/Nighthawk-Recruiting?node-id=102%3A2)
-2. Highlights Page (top highlights)
-3. Slideshow Style Home Page
+2. Profile List
+- Display all profiles in a table using axios and javascript's `appendChild` method. 
+- something like this:
+```js
+var tableRef = document.getElementById('playerTable');
+var newRow = tableRef.insertRow(-1);
+var nameCell = newRow.insertCell(0);
+var name = document.createTextNode(resp.data[i].name);
+nameCell.appendChild(name);
+```
